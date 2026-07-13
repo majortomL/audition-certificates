@@ -99,7 +99,7 @@ button:hover {
 
 .controls {
   display: grid;
-  grid-template-columns: minmax(220px, 1.1fr) repeat(5, minmax(135px, 0.55fr)) auto;
+  grid-template-columns: minmax(220px, 1.1fr) repeat(6, minmax(130px, 0.52fr)) auto;
   gap: 10px;
   align-items: end;
 }

@@ -37,6 +37,7 @@
     positions: new Map(),
     filters: {
       search: "",
+      layoutMode: "clustered",
       nodeType: "both",
       linkType: "mixed",
       nodeLimit: 140,
@@ -81,6 +82,7 @@
   const els = {
     summary: document.getElementById("summaryStrip"),
     search: document.getElementById("searchInput"),
+    layoutMode: document.getElementById("layoutModeSelect"),
     nodeType: document.getElementById("nodeTypeSelect"),
     linkType: document.getElementById("linkTypeSelect"),
     nodeLimit: document.getElementById("nodeLimitSelect"),
@@ -134,6 +136,12 @@
       applyFilters();
     }, 180));
 
+    els.layoutMode.addEventListener("change", () => {
+      state.filters.layoutMode = els.layoutMode.value;
+      applyLayoutModeUi();
+      applyFilters();
+    });
+
     els.nodeType.addEventListener("change", () => {
       state.filters.nodeType = els.nodeType.value;
       applyFilters();
@@ -161,6 +169,7 @@
 
     els.reset.addEventListener("click", () => {
       els.search.value = "";
+      els.layoutMode.value = "clustered";
       els.nodeType.value = "both";
       els.linkType.value = "mixed";
       els.nodeLimit.value = "140";
@@ -168,6 +177,7 @@
       els.communityDistance.value = "1";
       state.filters = {
         search: "",
+        layoutMode: "clustered",
         nodeType: "both",
         linkType: "mixed",
         nodeLimit: 140,
@@ -175,6 +185,7 @@
         communityDistance: 1,
         yearRange: null,
       };
+      applyLayoutModeUi();
       resetViewport();
       history.replaceState(null, "", location.pathname);
       applyFilters();
@@ -189,6 +200,10 @@
     window.addEventListener("hashchange", renderDetailFromHash);
     window.addEventListener("resize", debounce(() => {
       sizeCanvas();
+      if (state.filters.layoutMode === "bipartite") {
+        initializeBipartitePositions(state.graph.nodes, state.graph.links);
+        markPositionsDirty();
+      }
       renderGraph();
       renderTimeline();
     }, 120));
@@ -199,6 +214,21 @@
     els.timeline.addEventListener("pointermove", onTimelinePointerMove);
     els.timeline.addEventListener("pointerup", onTimelinePointerUp);
     els.timeline.addEventListener("pointerleave", onTimelinePointerUp);
+  }
+
+  function applyLayoutModeUi() {
+    const bipartite = state.filters.layoutMode === "bipartite";
+    els.nodeType.disabled = bipartite;
+    els.linkType.disabled = bipartite;
+
+    if (bipartite) {
+      els.nodeType.value = "both";
+      els.linkType.value = "person-place";
+      return;
+    }
+
+    els.nodeType.value = state.filters.nodeType;
+    els.linkType.value = state.filters.linkType;
   }
 
   function bindCanvasEvents(canvas) {
@@ -355,8 +385,9 @@
 
   function buildGraph() {
     const nodeStats = new Map();
-    const includePeople = state.filters.nodeType === "both" || state.filters.nodeType === "person";
-    const includePlaces = state.filters.nodeType === "both" || state.filters.nodeType === "place";
+    const bipartite = state.filters.layoutMode === "bipartite";
+    const includePeople = bipartite || state.filters.nodeType === "both" || state.filters.nodeType === "person";
+    const includePlaces = bipartite || state.filters.nodeType === "both" || state.filters.nodeType === "place";
 
     for (const certificate of state.filteredCertificates) {
       const seen = new Set();
@@ -399,9 +430,9 @@
 
     const sortedNodes = Array.from(nodeStats.values())
       .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
-    const nodes = state.filters.nodeLimit === 0
-      ? sortedNodes
-      : sortedNodes.slice(0, state.filters.nodeLimit);
+    const nodes = bipartite
+      ? selectBipartiteNodes(sortedNodes)
+      : (state.filters.nodeLimit === 0 ? sortedNodes : sortedNodes.slice(0, state.filters.nodeLimit));
 
     const selectedIds = new Set(nodes.map((node) => node.id));
     const linkStats = new Map();
@@ -414,7 +445,7 @@
         .filter((entity) => selectedIds.has(entity.id))
         .slice(0, 35);
 
-      if (state.filters.linkType === "mixed" || state.filters.linkType === "person-place") {
+      if (bipartite || state.filters.linkType === "mixed" || state.filters.linkType === "person-place") {
         for (const person of people) {
           for (const place of places) {
             addLink(linkStats, person.id, place.id, "person-place", certificate.id);
@@ -422,7 +453,7 @@
         }
       }
 
-      if (state.filters.linkType === "mixed" || state.filters.linkType === "person-person") {
+      if (!bipartite && (state.filters.linkType === "mixed" || state.filters.linkType === "person-person")) {
         for (let i = 0; i < people.length; i += 1) {
           for (let j = i + 1; j < people.length; j += 1) {
             addLink(linkStats, people[i].id, people[j].id, "person-person", certificate.id);
@@ -445,14 +476,24 @@
         target: nodeMap.get(link.targetId),
       }));
 
-    const communities = detectCommunities(nodes, links);
-    initializeNodePositions(nodes, communities);
-    state.graph = {nodes, links, communities};
+    const communities = bipartite ? [] : detectCommunities(nodes, links);
+    if (bipartite) {
+      initializeBipartitePositions(nodes, links);
+    } else {
+      initializeNodePositions(nodes, communities);
+    }
+    state.graph = {nodes, links, communities, layoutMode: state.filters.layoutMode};
     markGraphDirty();
     const limitText = state.filters.nodeLimit === 0 ? "no node limit" : `${state.filters.nodeLimit} node cap`;
-    const densityLabel = els.clusterDensity.selectedOptions[0].textContent.toLowerCase();
-    const distanceLabel = els.communityDistance.selectedOptions[0].textContent.toLowerCase();
-    setStatus(`${nodes.length.toLocaleString()} nodes, ${links.length.toLocaleString()} links, ${communities.length.toLocaleString()} communities · ${densityLabel} clusters · ${distanceLabel} distance · ${limitText}`);
+    if (bipartite) {
+      const placeCount = nodes.filter((node) => node.type === "place").length;
+      const personCount = nodes.length - placeCount;
+      setStatus(`${nodes.length.toLocaleString()} nodes, ${links.length.toLocaleString()} person-place links, ${placeCount.toLocaleString()} places top, ${personCount.toLocaleString()} people bottom · bipartite · ${limitText}`);
+    } else {
+      const densityLabel = els.clusterDensity.selectedOptions[0].textContent.toLowerCase();
+      const distanceLabel = els.communityDistance.selectedOptions[0].textContent.toLowerCase();
+      setStatus(`${nodes.length.toLocaleString()} nodes, ${links.length.toLocaleString()} links, ${communities.length.toLocaleString()} communities · ${densityLabel} clusters · ${distanceLabel} distance · ${limitText}`);
+    }
   }
 
   function addLink(linkStats, sourceId, targetId, type, certificateId) {
@@ -477,6 +518,34 @@
     const link = linkStats.get(key);
     link.weight += 1;
     link.certIds.add(certificateId);
+  }
+
+  function selectBipartiteNodes(sortedNodes) {
+    if (state.filters.nodeLimit === 0) {
+      return sortedNodes;
+    }
+
+    const limit = state.filters.nodeLimit;
+    const places = sortedNodes.filter((node) => node.type === "place");
+    const people = sortedNodes.filter((node) => node.type === "person");
+    const placeTarget = Math.max(1, Math.min(places.length, Math.round(limit * 0.3)));
+    const personTarget = Math.max(1, Math.min(people.length, limit - placeTarget));
+    const selected = [...places.slice(0, placeTarget), ...people.slice(0, personTarget)];
+
+    if (selected.length < limit) {
+      const selectedIds = new Set(selected.map((node) => node.id));
+      for (const node of sortedNodes) {
+        if (selected.length >= limit) {
+          break;
+        }
+        if (!selectedIds.has(node.id)) {
+          selected.push(node);
+          selectedIds.add(node.id);
+        }
+      }
+    }
+
+    return selected;
   }
 
   function detectCommunities(nodes, links) {
@@ -632,9 +701,72 @@
     });
   }
 
+  function initializeBipartitePositions(nodes, links) {
+    const width = els.canvas.clientWidth || 800;
+    const height = els.canvas.clientHeight || 500;
+    const marginX = Math.max(36, Math.min(88, width * 0.07));
+    const places = nodes
+      .filter((node) => node.type === "place")
+      .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
+    const people = nodes
+      .filter((node) => node.type === "person")
+      .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
+
+    const placeBandHeight = Math.max(70, Math.min(height * 0.2, 150));
+    const personBandHeight = Math.max(180, height * 0.43);
+    assignBipartiteBand(places, marginX, width - marginX, height * 0.16, placeBandHeight);
+    assignBipartiteBand(people, marginX, width - marginX, height * 0.68, personBandHeight);
+
+    for (const node of nodes) {
+      node.vx = 0;
+      node.vy = 0;
+      node.mass = 1;
+      node.weightedDegree = 0;
+      node.community = node.type === "place" ? 1 : 0;
+      node.communityColor = node.type === "place" ? colors.place : colors.person;
+    }
+
+    for (const link of links) {
+      const weight = Math.max(1, Math.sqrt(link.weight));
+      link.source.weightedDegree += weight;
+      link.target.weightedDegree += weight;
+    }
+  }
+
+  function assignBipartiteBand(group, left, right, centerY, bandHeight) {
+    if (!group.length) {
+      return;
+    }
+
+    const canvasHeight = els.canvas.clientHeight || 500;
+    const width = Math.max(1, right - left);
+    const columns = Math.max(1, Math.ceil(Math.sqrt(group.length * width / Math.max(1, bandHeight))));
+    const rows = Math.max(1, Math.ceil(group.length / columns));
+    const xStep = columns > 1 ? width / (columns - 1) : 0;
+    const yStep = rows > 1 ? bandHeight / (rows - 1) : 0;
+    const top = centerY - bandHeight / 2;
+
+    group.forEach((node, index) => {
+      const col = index % columns;
+      const row = Math.floor(index / columns);
+      const rowOffset = rows > 1 && row % 2 ? xStep * 0.34 : 0;
+      node.radius = Math.max(5, Math.min(18, 4 + Math.sqrt(node.count) * 1.35));
+      node.x = clamp(left + col * xStep + rowOffset, node.radius + 8, right - node.radius - 8);
+      node.y = clamp(top + row * yStep, node.radius + 8, canvasHeight - node.radius - 8);
+      state.positions.set(node.id, {x: node.x, y: node.y});
+    });
+  }
+
   function startSimulation() {
     if (state.simulation.frame) {
       cancelAnimationFrame(state.simulation.frame);
+    }
+    if (state.filters.layoutMode === "bipartite") {
+      state.simulation.running = false;
+      state.simulation.frame = null;
+      markPositionsDirty();
+      renderGraph();
+      return;
     }
     state.simulation.ticks = 0;
     state.simulation.alpha = 1;
@@ -1949,10 +2081,13 @@
           context.stroke();
         }
 
+        const isBipartite = graph.layoutMode === "bipartite";
+        const labelFloor = isBipartite ? 12 : 3;
+        const labelLimit = isBipartite ? 12 : 28;
         const labelNodes = graph.nodes
-          .filter((node) => node.count >= 3 || node === hoverNode)
+          .filter((node) => node.count >= labelFloor || node === hoverNode)
           .sort((a, b) => b.count - a.count)
-          .slice(0, 28);
+          .slice(0, labelLimit);
         const labelScale = clamp(view.scale, 0.65, 2.2);
         context.font = `${12 * labelScale}px Inter, system-ui, sans-serif`;
         context.textBaseline = "middle";

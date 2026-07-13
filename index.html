@@ -32,6 +32,13 @@
         <input id="searchInput" type="search" placeholder="Person, place, work, library, text">
       </label>
       <label>
+        <span>Layout</span>
+        <select id="layoutModeSelect">
+          <option value="clustered" selected>Clustered ForceAtlas2</option>
+          <option value="bipartite">Bipartite places/people</option>
+        </select>
+      </label>
+      <label>
         <span>Nodes</span>
         <select id="nodeTypeSelect">
           <option value="both">People and places</option>
@@ -112,7 +119,7 @@
     </section>
   </div>
 
-  <script src="js/app.js?v=community-params-20260713"></script>
+  <script src="js/app.js?v=bipartite-layout-20260713"></script>
 </body>
 
 </html>
