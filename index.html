@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audition Certificates Network</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Network exploration interface for annotated Arabic audition certificate data.">
+  <meta name="theme-color" content="#f6f4ee">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="manifest" href="site.webmanifest">
+</head>
+
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="title-block">
+        <p class="eyebrow">Audition certificates</p>
+        <h1>Transmission Network</h1>
+      </div>
+      <div class="summary-strip" id="summaryStrip">
+        <span>Loading dataset...</span>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Network controls">
+      <label>
+        <span>Search</span>
+        <input id="searchInput" type="search" placeholder="Person, place, work, library, text">
+      </label>
+      <label>
+        <span>Nodes</span>
+        <select id="nodeTypeSelect">
+          <option value="both">People and places</option>
+          <option value="person">People</option>
+          <option value="place">Places</option>
+        </select>
+      </label>
+      <label>
+        <span>Links</span>
+        <select id="linkTypeSelect">
+          <option value="mixed">People-place and co-presence</option>
+          <option value="person-place">People to places</option>
+          <option value="person-person">Person co-presence</option>
+        </select>
+      </label>
+      <label>
+        <span>Limit</span>
+        <select id="nodeLimitSelect">
+          <option value="90">90 nodes</option>
+          <option value="140" selected>140 nodes</option>
+          <option value="220">220 nodes</option>
+          <option value="500">500 nodes</option>
+          <option value="1000">1,000 nodes</option>
+          <option value="2500">2,500 nodes</option>
+          <option value="0">No limit</option>
+        </select>
+      </label>
+      <label>
+        <span>Cluster Density</span>
+        <select id="clusterDensitySelect">
+          <option value="0.75">Loose</option>
+          <option value="1" selected>Balanced</option>
+          <option value="1.35">Tight</option>
+          <option value="1.75">Very tight</option>
+        </select>
+      </label>
+      <label>
+        <span>Community Distance</span>
+        <select id="communityDistanceSelect">
+          <option value="0.75">Near</option>
+          <option value="1" selected>Balanced</option>
+          <option value="1.35">Far</option>
+          <option value="1.75">Very far</option>
+        </select>
+      </label>
+      <button id="resetButton" type="button">Reset</button>
+    </section>
+
+    <main class="workspace">
+      <section class="graph-pane" aria-label="Network graph">
+        <canvas id="graphCanvas"></canvas>
+        <div class="graph-overlay">
+          <div class="graph-status">
+            <span id="rendererBadge" class="renderer-badge">Renderer pending</span>
+            <span id="statusText">Preparing graph...</span>
+          </div>
+          <div id="hoverText"></div>
+        </div>
+      </section>
+
+      <aside class="detail-pane" id="detailPane" aria-label="Detail view">
+        <div class="empty-detail">
+          <h2>Select a datapoint</h2>
+          <p>Choose a node in the graph or a certificate from a detail list.</p>
+        </div>
+      </aside>
+    </main>
+
+    <section class="timeline-pane" aria-label="Linked timeline">
+      <div class="timeline-header">
+        <div>
+          <h2>Timeline</h2>
+          <p id="timelineCaption">Certificates grouped by dated annotations.</p>
+        </div>
+        <button id="clearTimelineButton" type="button">Clear years</button>
+      </div>
+      <svg id="timelineSvg" role="img" aria-label="Certificate timeline"></svg>
+    </section>
+  </div>
+
+  <script src="js/app.js?v=community-params-20260713"></script>
+</body>
+
+</html>

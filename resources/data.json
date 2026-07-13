@@ -1,0 +1,6730 @@
+[
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "أبو بكر محمد بن الحسين بن عبد الله الآجري"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "أخلاق حملة القرآن "
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          "AbdulRahman AlMaiman"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "status": [
+          "wip"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          ""
+        ],
+        "catalog": [
+          ""
+        ],
+        "classmark": [
+          "277 "
+        ],
+        "folio_number": [
+          "34r"
+        ],
+        "library": [
+          "ASIREFENDI"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          ""
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 303,
+        "guid": "0e64717e-48fe-4c70-b065-da03b8f4f108",
+        "startIndex": 252,
+        "text": "شمس الدين محمد بن محمود بن أحمد بن أمير حسن السيواسي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi",
+            "writer"
+          ]
+        },
+        "endIndex": 465,
+        "guid": "206fb308-27c4-4a8b-9b0d-c7f6fb5d0b9f",
+        "startIndex": 430,
+        "text": "أحمد بن رجب بن الحسن بن محمد السلامي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "location": [
+            [
+              "bilad-al-sham",
+              "damascus"
+            ]
+          ]
+        },
+        "endIndex": 479,
+        "guid": "26ee5899-eaeb-49dd-bb38-17edb7fca035",
+        "startIndex": 475,
+        "text": "دمشق ",
+        "type": "place"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami",
+            "owner"
+          ]
+        },
+        "endIndex": 216,
+        "guid": "32713b38-35b8-4284-9d52-3c9f1d81ca9e",
+        "startIndex": 166,
+        "text": "شهاب الدين أبو العباس أحمد بن العباس بن محمد الحلبي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "30"
+          ],
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "month": [
+            "12"
+          ],
+          "year": [
+            "768"
+          ]
+        },
+        "endIndex": 530,
+        "guid": "383f5956-4dd8-4e2f-9152-dbcabd8ad478",
+        "startIndex": 483,
+        "text": "أواخر ذي الحجة الحرام من سنة ثمان وستين وسبعمائة",
+        "type": "date"
+      }
+    ],
+    "text": "الحمد لله رب العالمين وصلى الله على محمد النبي المصطفى وآله وصحبه أجمعين أما بعد فقد سمع علي كتاب أخلاق حملة القرآن للآجري رحمه الله كاتبه الشيخ العالم الفاضل السالك شهاب الدين أبو العباس أحمد بن العباس بن محمد الحلبي بقراءة الشيخ العالم الحافظ المقرئ شمس الدين محمد بن محمود بن أحمد بن أمير حسن السيواسي وفقنا الله للعمل به وإياهما وأخبرتهما بسندي فيه أولا وأذنت لهما في روايته مع جميع ما يجوز لي وعني روايته بشرطه عند أهله كتبه أحمد بن رجب بن الحسن بن محمد السلامي بمحروسة دمشق في أواخر ذي الحجة الحرام من سنة ثمان وستين وسبعمائة حامدا مصليا مسلما مستغفرا "
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "محمد بن سعيد بن يحيى بن علي بن الدبيثي"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "فضائل ليلة النصف من شعبان"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          "AbdulRahman AlMaiman"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "status": [
+          "wip"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          ""
+        ],
+        "catalog": [
+          ""
+        ],
+        "classmark": [
+          "277 "
+        ],
+        "folio_number": [
+          "73v"
+        ],
+        "library": [
+          "ASIREFENDI"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          ""
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami",
+            "owner"
+          ]
+        },
+        "endIndex": 250,
+        "guid": "2829b145-f6e4-4a7d-9ca9-50545206148d",
+        "startIndex": 215,
+        "text": "شهاب الدين أبوالعباس أحمد بن العباس ",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "location": [
+            [
+              "bilad-al-sham",
+              "damascus"
+            ]
+          ]
+        },
+        "endIndex": 417,
+        "guid": "69c7799f-e41a-4321-8317-001b563414f8",
+        "startIndex": 413,
+        "text": "دمشق ",
+        "type": "place"
+      },
+      {
+        "attributes": {
+          "day": [
+            null
+          ],
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "month": [
+            "12"
+          ],
+          "year": [
+            "768"
+          ]
+        },
+        "endIndex": 458,
+        "guid": "735ebf3f-5a3d-4674-9f57-d1fb6a9771ac",
+        "startIndex": 424,
+        "text": "ذي الحجة من سنة ثمان وستين وسبعمائة",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi",
+            "writer"
+          ]
+        },
+        "endIndex": 403,
+        "guid": "9e344d59-a0f4-4c4c-ac5e-b661d8a12f8e",
+        "startIndex": 368,
+        "text": "أحمد بن رجب بن الحسن بن محمد السلامي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 187,
+        "guid": "e0fca7de-b7d5-437d-8864-db58360ac7cc",
+        "startIndex": 136,
+        "text": "شمس الدين محمد بن محمود بن أحمد بن أمير حسن السيواسي",
+        "type": "person"
+      }
+    ],
+    "text": "الحمد لله وسلام على عباده الذين اصطفى وحسبنا الله وكفى وبعد فقد قرأ علي كتاب فضائل النصف من شعبان للدبيثي رحمه الله الشيخ الصالح العالم شمس الدين محمد بن محمود بن أحمد بن أمير حسن السيواسي فسمعه الشيخ الصالح السالك شهاب الدين أبوالعباس أحمد بن العباس كاتبه الحلبي وجماعة في الأصل وأذنت لهم روايته بسندي فيه تراه أوله مع جميع ما يجوز لي وعني روايته بشرطه عند أهله كتبه أحمد بن رجب بن الحسن بن محمد السلامي بمحروسة دمشق أواخر ذي الحجة من سنة ثمان وستين وسبعمائة حامدا مصليا مسلما"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "محمد بن محمود بن محمد بن عباد الأصفهاني"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "القواعد الكلية"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          "AbdulRahman AlMaiman"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "status": [
+          "wip"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          ""
+        ],
+        "catalog": [
+          ""
+        ],
+        "classmark": [
+          "471"
+        ],
+        "folio_number": [
+          "96r"
+        ],
+        "library": [
+          "ASIREFENDI"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          ""
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi",
+            "writer"
+          ]
+        },
+        "endIndex": 517,
+        "guid": "0c6f5e6c-7e99-450f-b743-3ece1b7a8a1e",
+        "startIndex": 479,
+        "text": "محمد بن محمود بن محمد بن عباد الأصفهاني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            null
+          ],
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "month": [
+            "1"
+          ],
+          "year": [
+            "676"
+          ]
+        },
+        "endIndex": 553,
+        "guid": "4f909d7b-a5b6-49ba-989a-601cb34f9aba",
+        "startIndex": 526,
+        "text": "المحرم سنة ست وسبعين وستمائة",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 261,
+        "guid": "9afb037f-3dbe-4af3-8507-c9d5492b319f",
+        "startIndex": 187,
+        "text": "أحمد بن سيدنا قاضي القضاة محيي الملة والدين ابن سيدنا قاضي القضاة زكي الدين",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "location": [
+            [
+              "egypt",
+              "cairo"
+            ]
+          ]
+        },
+        "endIndex": 558,
+        "guid": "daf5ff59-b974-421b-ac78-51b8a877f2c0",
+        "startIndex": 556,
+        "text": "مصر",
+        "type": "place"
+      }
+    ],
+    "text": "قرأ علي هذا الكتاب المسمى بالقواعد الكلية من أوله إلى آخره المولى السيد الصدر الأجل الأوحد الإمام العالم الفاضل الكامل المتقن المحقق الحسيب النسيب علاء الملة والدين شرف الإسلام والمسلمين أحمد بن سيدنا قاضي القضاة محيي الملة والدين ابن سيدنا قاضي القضاة زكي الدين أدام الله علوه ورحم سلفه قراءة بحث وإمعان وتحقيق وإتقان مع التفطن لرموزه ومعانيه والتيقظ لدقائقه ومبانيه والله يرزقه وإيانا صالح القول والعمل ويصونه وإيانا عن الخطأ والخطل بمنه وكرمه كتبه مؤلفه الفقير إلى الله تعالى محمد بن محمود بن محمد بن عباد الأصفهاني بتاريخ المحرم سنة ست وسبعين وستمائة بمصر المحروسة حامدا لله ومصليا على سيدنا ونبينا محمد وآله وعترته الطاهرين حسبنا الله ونعم الوكيل"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "عبد الرحمن بن عبد القادر بن إبراهيم الحسني الحسيني الكيلاني"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "مرآة الحسن البديع في حلية الرسول الشفيع"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          "AbdulRahman AlMaiman"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "status": [
+          "wip"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          ""
+        ],
+        "catalog": [
+          ""
+        ],
+        "classmark": [
+          "60"
+        ],
+        "folio_number": [
+          "1r"
+        ],
+        "library": [
+          "ASIREFENDI"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          ""
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 518,
+        "guid": "259c1fed-afe1-424e-9c62-edee92287ba1",
+        "startIndex": 502,
+        "text": "عبد الرزاق الناشر",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi",
+            "writer"
+          ]
+        },
+        "endIndex": 208,
+        "guid": "7fca5027-4064-4fe0-a297-bcc7779bfbf0",
+        "startIndex": 167,
+        "text": "عبد الرحمن الحسني الحسيني الصديقي الكيلاني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 466,
+        "guid": "8a71d1a9-1a59-419c-88fb-740c0c5be099",
+        "startIndex": 455,
+        "text": "مصطفى العاشر",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "4"
+          ],
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "month": [
+            "8"
+          ],
+          "year": [
+            "1163"
+          ]
+        },
+        "endIndex": 956,
+        "guid": "b628918f-b29a-4b67-94b8-1d228cb4e697",
+        "startIndex": 918,
+        "text": "رابع شهر شعبان سنة ألف ومئة وثلاث وستين",
+        "type": "date"
+      }
+    ],
+    "text": "بسم الله الرحمن الرحيم الحمد لله رب العالمين وصلى الله على أشرف خلقه أجمعين وبعد فيقول مؤلف هذه الفوائد وناظم ما اشتملت عليه من الفرائد العبد المفتقر للإمداد السبحاني عبد الرحمن الحسني الحسيني الصديقي الكيلاني نقلت هذه النسخة عن النسخة المكتوبة بقلمي وخطي وأمررت على هذه قلم التصحيح بمراعاتي وضبطي وقرأها علي وأنا أسمع فرقدا الكمال وكوكبا سماء الإفضال غرتي جبهة الزمان وسميي أفق النبل والعرفان رضيعي لبان المعارف وزبدتي أرباب العوارف ذي المجد الباهر جناب مصطفى العاشر وصنوه المجلي في حلبة المفاخر جناب عبد الرزاق الناشر سليلا مثنى الرياسة ومن جعل الله نور الفضل نبراسه حجة العجم على العرب في الفصاحة والأدب من أنشدت الأفواه لما رأوا فقده يا دهر بع رتب المعالي بعده وكيف وهو سمي المصطفى وله الحظ الوافي من الاصطفا رحمه الله رحمة تستغرق فيها ذنوبه ويطفح من منهل غفرانها ذنوبه وأبقى نجليه المخدومين والسعيدين بحول الله والرشيدين ونفحهما من نفحات العناية الأزلية ما يبلغهما في الدارين كل مرام وأمنية حرره مؤلفه المرقوم في رابع شهر شعبان سنة ألف ومئة وثلاث وستين من هجرة من أنزل عليه الكتاب المبين صلى الله عليه وعلى آله وصحبه الكرام ما طاب نفح الأراك والبشام وتعطرت الطروس بالبداءة بالحمد وبالختام"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "sama"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "محمد بن أحمد عقيلة المكي"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "المواهب الجزيلة في مرويات الفقير إلى الله تعالى محمد بن أحمد عقيلة"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          "AbdulRahman AlMaiman"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "status": [
+          "wip"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          ""
+        ],
+        "catalog": [
+          ""
+        ],
+        "classmark": [
+          "65"
+        ],
+        "folio_number": [
+          "137r"
+        ],
+        "library": [
+          "ASIREFENDI"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          ""
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi",
+            "reader",
+            "writer"
+          ]
+        },
+        "endIndex": 182,
+        "guid": "92e2e5e4-4977-432b-a5b5-9277f9b355d7",
+        "startIndex": 159,
+        "text": "محمد بن أحمد عقيلة المكي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 98,
+        "guid": "cc24bf52-42f8-43d5-bfe6-bab7c2f55de1",
+        "startIndex": 93,
+        "text": "محمود ",
+        "type": "person"
+      }
+    ],
+    "text": "الحمد لله وبعد فقد سمع مني جميع هذه المسلسلات السيد الجليل العالم العامل الفاضل الكامل السيد محمود كان الله الله [كذا] تعالى له وبلغه كل خير كتبه العبد الفقير محمد بن أحمد عقيلة المكي عفا الله عنه وقد أجزته بها وبما حواه هذا الثبت من الأسانيد صـ[ـح؟]"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "عبد الرؤوف المناوي"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "كنوز الحقائق في حديث خير الخلائق "
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          "AbdulRahman AlMaiman"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "status": [
+          "wip"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          ""
+        ],
+        "catalog": [
+          ""
+        ],
+        "classmark": [
+          "73"
+        ],
+        "folio_number": [
+          "105r"
+        ],
+        "library": [
+          "ASIREFENDI"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          ""
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 218,
+        "guid": "0cca0de2-1b8d-4eff-ad40-a64f5b46de38",
+        "startIndex": 207,
+        "text": "محمد الخليلي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader",
+            "writer"
+          ]
+        },
+        "endIndex": 136,
+        "guid": "a7098606-c4bb-44c4-9106-5b59fc95c75e",
+        "startIndex": 125,
+        "text": "محمد السروري",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "3"
+          ],
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "month": [
+            "3"
+          ],
+          "year": [
+            "1127"
+          ]
+        },
+        "endIndex": 401,
+        "guid": "b5ac959b-cfb1-4ad8-b723-ad6987c34d82",
+        "startIndex": 367,
+        "text": " مضت من ربيع الأول من شهور سنة 1127",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "location": [
+            [
+              "bilad-al-sham",
+              "jerusalem",
+              "madrasa_baladiya"
+            ]
+          ]
+        },
+        "endIndex": 354,
+        "guid": "e6df2624-83e0-412a-87e5-09750259bd2a",
+        "startIndex": 309,
+        "text": "المدرسة البلدية المجاورة بالمسجد الأقصى الشريف",
+        "type": "place"
+      }
+    ],
+    "text": "قوبلت هذه النسخة على النسخة المكتتبة منها ورأينا فيها بعض أحاديث فيها تقديم وتأخير وهذا لا يضر وقرأ هذه الأحاديث كلها الفقير محمد السروري على شيخه الإمام العالم العلامة ولي الله بلا خلاف مولانا المحدث الشيخ محمد الخليلي نفعنا الله ببركته آمين وكتبنا على طرة الكتاب بعض كلمات غريبة وضبط لبعض الأحاديث الشريفة بالمدرسة البلدية المجاورة بالمسجد الأقصى الشريف تحريرا في 3 مضت من ربيع الأول من شهور سنة 1127 اللهم كن لصاحب هذا الكتاب عونا ومعينا وأيده كما أيدت أنبياءك [في الأصل أنبيائك] ورسلك وخاصة الصديقين من خلقك وبلغه مأموله وما يتمناه في الدنيا والآخرة ببركة نبيك سيدنا ومولانا محمد صلى الله عليه وسلم"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "موفق الدين عبد اللطيف بن يوسف بن علي بن محمد بن علي البغدادي "
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "المجرد في غريب الحديث "
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          "AbdulRahman AlMaiman"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "status": [
+          "wip"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          ""
+        ],
+        "catalog": [
+          ""
+        ],
+        "classmark": [
+          "74"
+        ],
+        "folio_number": [
+          "1r"
+        ],
+        "library": [
+          "ASIREFENDI"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          ""
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 280,
+        "guid": "0655dfad-9d4d-4f5d-8881-5b8e3d37c469",
+        "startIndex": 228,
+        "text": "رشيد الدين أبو محمد عبد الظاهر بن نشوان الروحي السعدي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "1- 10"
+          ],
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "month": [
+            "11"
+          ],
+          "year": [
+            "602"
+          ]
+        },
+        "endIndex": 1077,
+        "guid": "1847a631-bf8b-44da-be46-d8edbbf2a856",
+        "startIndex": 1035,
+        "text": "العشر الأول من ذي القعدة سنة اثني [وستماية]",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            "7cb6292e-342a-46ce-a66e-b2662d28dac8"
+          ],
+          "revisor": [
+            "Boris Liebrenz"
+          ],
+          "role": [
+            "owner",
+            "reader"
+          ]
+        },
+        "endIndex": 584,
+        "guid": "290109e8-e5ab-48aa-9598-e3ae0ab6d1cd",
+        "startIndex": 529,
+        "text": "ثقة الدين أبو الميمون عبد الوهاب بن عتيق بن وردان القرشي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 732,
+        "guid": "377359fc-a9ad-426d-bfa1-0dc5ba824090",
+        "startIndex": 704,
+        "text": "عبد السلام بن علي بن عبد الله",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 662,
+        "guid": "38a77132-99c9-4803-a64e-5bea77e94230",
+        "startIndex": 623,
+        "text": "أبو محمد عبد العظيم بن عبد القوي المنذري",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 324,
+        "guid": "7015c758-7c09-46e1-8cd1-d49fa9be406a",
+        "startIndex": 290,
+        "text": "أبو العز مكرم بن أبي الحسن الأنصاري",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 867,
+        "guid": "7cf25c46-bb1e-4de5-927f-4b57fcfa0655",
+        "startIndex": 837,
+        "text": "أبو بكر بن حسن بن يوسف الكوراني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 355,
+        "guid": "7f2e2998-7977-48a9-bbff-ec43390f9a52",
+        "startIndex": 334,
+        "text": "محمد بن يوسف [الضرير؟]",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 205,
+        "guid": "939cdfa3-0b45-47c6-83c4-56c37f46929b",
+        "startIndex": 144,
+        "text": " أبي عبد الله محمد بن عبد العزيز بن أبي القاسم الحسني الإدريسي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "writer"
+          ]
+        },
+        "endIndex": 989,
+        "guid": "9431bb05-6a34-42f5-8b7a-d622b2731311",
+        "startIndex": 953,
+        "text": "يوسف بن إبراهيم بن أبي الحسين الغساني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ]
+        },
+        "endIndex": 1131,
+        "guid": "adf07104-f140-4abc-ae82-382d446bac71",
+        "startIndex": 1079,
+        "text": "صح سماعهم [على ما ذكر؟] وكتب عبد [اللطيف البغدادي...]",
+        "type": "signature_of_musmi"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami",
+            "reader"
+          ]
+        },
+        "endIndex": 380,
+        "guid": "e12a5eaa-d22d-498f-8fbc-ac2c29349b8a",
+        "startIndex": 358,
+        "text": "إياس بن عبد الله الرومي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 96,
+        "guid": "e2614ca9-e874-4b3c-966c-70b2761f8dd8",
+        "startIndex": 50,
+        "text": "موفق الدين أبي محمد عبد اللطيف بن يوسف البغدادي",
+        "type": "person"
+      }
+    ],
+    "text": "سمع جميع هذا الكتاب على مصنفه الشيخ الفقيه العالم موفق الدين أبي محمد عبد اللطيف بن يوسف البغدادي النحوي اللغوي بقراءة السيد الأجل العالم الشريف أبي عبد الله محمد بن عبد العزيز بن أبي القاسم الحسني الإدريسي في مجلس واحد الفقهاء رشيد الدين أبو محمد عبد الظاهر بن نشوان الروحي السعدي والفقيه أبو العز مكرم بن أبي الحسن الأنصاري والفقيه محمد بن يوسف [الضرير؟] وإياس بن عبد الله الرومي فتى الشيخ المُسَمَّى وسمع من أوله إلى حرف الشين بقراءته ومن حرف الفاء إلى آخر الكتاب بقراءة الشريف المذكور صاحبه الفقيه الحافظ المقرئ مفيد الأصحاب ثقة الدين أبو الميمون عبد الوهاب بن عتيق بن وردان القرشي وناوله الشيخ جميع الكتاب وسمع الفقيه أبو محمد عبد العظيم بن عبد القوي المنذري حرف الفاء وناوله الشيخ جميع الكتاب وسمع عبد السلام بن علي بن عبد الله جميع الكتاب ما خلا قوله من صام الدهر فلا صام | ولا ...| إلى قوله بحبحة الجنة وأجازه الشيخ ما فاته وسمع أبو بكر بن حسن بن يوسف الكوراني جميع الكتاب ما خلا حرف الألف وأجازه الشيخ المذكور وسمع معهم الجميع مثبت هذه الأسماء يوسف بن إبراهيم بن أبي الحسين الغساني وأجازه الشيخ المذكور أن [يرويه عنه] وذلك في العشر الأول من ذي القعدة سنة اثني [وستماية] صح سماعهم [على ما ذكر؟] وكتب عبد [اللطيف البغدادي...]"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "أحمد بن علي بن حجر العسقلاني"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "المجمع المؤسس للمعجم المفهرس"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          "AbdulRahman AlMaiman"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "status": [
+          "wip"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          ""
+        ],
+        "catalog": [
+          ""
+        ],
+        "classmark": [
+          "75"
+        ],
+        "folio_number": [
+          "188r"
+        ],
+        "library": [
+          "ASIREFENDI"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          ""
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 672,
+        "guid": "059c0644-f9f7-4669-8a63-d2c9095ae5e6",
+        "startIndex": 652,
+        "text": "بدر الدين حسن بن عبد ",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 738,
+        "guid": "09433a1c-380f-4cb6-913f-d1ccfb7e427d",
+        "startIndex": 724,
+        "text": "جمال الدين يوسف",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 538,
+        "guid": "0cf9e0c9-4cc1-4039-b3e3-462d54868844",
+        "startIndex": 512,
+        "text": "برهان الدين محمد بن الحنبلي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 586,
+        "guid": "322a293b-b74b-4111-8251-3ff5b1fdc2a1",
+        "startIndex": 547,
+        "text": " شهاب الدين بن الشيخ علاء الدين البغدادي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 448,
+        "guid": "337f2187-7f24-4af7-bdaa-c346345f1e17",
+        "startIndex": 445,
+        "text": "أحمد",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 376,
+        "guid": "43247977-ebfb-4179-b8a5-4d5fdc849b31",
+        "startIndex": 340,
+        "text": "شمس الدين محمد بن محمد بن محمد الجزري",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 442,
+        "guid": "4d2856ef-c28b-466d-83fc-8e827f21b021",
+        "startIndex": 433,
+        "text": "عبد الرحيم",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 613,
+        "guid": "5b539296-432b-4234-bf97-979d97e0c81d",
+        "startIndex": 611,
+        "text": "علي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ]
+        },
+        "endIndex": 1260,
+        "guid": "5dfab93e-70d4-483e-bd3f-8029ea35e877",
+        "startIndex": 1064,
+        "text": "صحيح ذلك وأجزت لهم رواية ما يجوز لي وعني روايته كتبه أقل عبيد الله وأحقرهم وأحوجهم إلى رحمة ربه وأفقرهم أبو الفتح محمد بن محمد بن علي السكندري في التاريخ المذكور أعلاه حامدا مصليا على محمد خير خلقه",
+        "type": "signature_of_musmi"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 608,
+        "guid": "6783acd4-9a5c-43b7-bc5c-6d15aa3f2d74",
+        "startIndex": 602,
+        "text": "أبو بكر",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 503,
+        "guid": "73c3687f-372b-41c4-ab32-4e6c3d015f87",
+        "startIndex": 477,
+        "text": " بدر الدين الحسين الأسطواني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 715,
+        "guid": "75eb8fa1-debd-44c4-b651-1ad0f31e2b16",
+        "startIndex": 680,
+        "text": "علاء الدين بن الشيخ عثمان [الىلىلي؟]",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 599,
+        "guid": "7806e551-2e46-454e-b1ce-f4835ca3ada6",
+        "startIndex": 596,
+        "text": "محمد",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 782,
+        "guid": "aac724e7-15e8-4efc-bebe-aaf80567281c",
+        "startIndex": 742,
+        "text": "زين الدين عبد الغني بن [...] عبدان المؤذن",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "11"
+          ],
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "month": [
+            "7"
+          ],
+          "year": [
+            "902"
+          ]
+        },
+        "endIndex": 964,
+        "guid": "acc4ad43-bea8-47ab-b6c5-b3654ff51b6a",
+        "startIndex": 923,
+        "text": "حادي عشر شهر رجب الفرد سنة اثنتين وتسعماية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader",
+            "writer"
+          ]
+        },
+        "endIndex": 84,
+        "guid": "c29703c9-b829-4990-a06a-2b383e8ba3cb",
+        "startIndex": 40,
+        "text": "إبراهيم بن محمد بن إبراهيم بن المعتمد الشافعي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 228,
+        "guid": "de955b6f-ee69-4fd3-bee7-b6f0da544282",
+        "startIndex": 136,
+        "text": "شمس الدين أبي الفتح محمد بن الشيخ بدر الدين محمد بن نور الدين علي السكندري ثم المصري ثم المزي",
+        "type": "person"
+      }
+    ],
+    "text": "الحمد لله قرأ كاتبه فقير عفو الله تعالى إبراهيم بن محمد بن إبراهيم بن المعتمد الشافعي لطف الله به على الشيخ العالم المسند المعمر الرحلة شمس الدين أبي الفتح محمد بن الشيخ بدر الدين محمد بن نور الدين علي السكندري ثم المصري ثم المزي أبقاه الله تعالى المسلسل بالمصافحة والمسلسل بالاتكاء و [القارئات؟] المنقولة من خط الشيخ الإمام الحافظ العلامة شمس الدين محمد بن محمد بن محمد الجزري [في الأصل الحري] بروايته عنه والقصيدة فسمعه ولدا كاتبه عبد الرحيم وأحمد |في الثانية من عمره| والشيخ بدر الدين الحسين الأسطواني والشيخ برهان الدين محمد بن الحنبلي والفاضل شهاب الدين بن الشيخ علاء الدين البغدادي وأولاده محمد وأبو بكر وعلي في الأولى وأبو بكر في الرابعة والشيخ بدر الدين حسن بن عبد والشيخ علاء الدين بن الشيخ عثمان [الىلىلي؟] |وولده جمال الدين يوسف| وزين الدين عبد الغني بن [...] عبدان المؤذن وأجاز لهم جميع ما يجوز له وعنه روايته وبعد ذلك سمعوا الحديث المسلسل بالأولية من لفظه وأجاز لهم جميع ما يجوز له وعنه روايته وصح ذلك وثبت في حادي عشر شهر رجب الفرد سنة اثنتين وتسعماية أحسن الله عاقبتها والحمد لله وحده وصلواته وسلامه على سيدنا محمد وآله وصحبه حسبنا الله ونعم الوكيل صحيح ذلك وأجزت لهم رواية ما يجوز لي وعني روايته كتبه أقل عبيد الله وأحقرهم وأحوجهم إلى رحمة ربه وأفقرهم أبو الفتح محمد بن محمد بن علي السكندري في التاريخ المذكور أعلاه حامدا مصليا على محمد خير خلقه وقرأ غير ختمة [...] على الشيخ العلامة يوسف المبرد وعلى الشيخ العلامة شهاب الدين العسكري بمدرسة أبي عمر بصالحية دمشق المحروسة وعلى شيخ بدر الدين حسن [...] قبلهم من سنة اثنتين وتسعماية "
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          true
+        ],
+        "type": [
+          "sama"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "أحمد بن علي بن حجر العسقلاني"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "المجمع المؤسس للمعجم المفهرس"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          "AbdulRahman AlMaiman"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "status": [
+          "wip"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          ""
+        ],
+        "catalog": [
+          ""
+        ],
+        "classmark": [
+          "75"
+        ],
+        "folio_number": [
+          "193v"
+        ],
+        "library": [
+          "ASIREFENDI"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          ""
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "day": [
+            null
+          ],
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "month": [
+            "7"
+          ],
+          "year": [
+            "837"
+          ]
+        },
+        "endIndex": 272,
+        "guid": "1297aa11-f7f5-442d-9fc9-cab2845a2fff",
+        "startIndex": 257,
+        "text": "شهر رجب سنة 827 ",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "writer"
+          ]
+        },
+        "endIndex": 425,
+        "guid": "6461c9ba-caf0-4eeb-9a80-fa03a56d67c9",
+        "startIndex": 395,
+        "text": "خطا[ب] بن عمر بن مهنا الغز[اوي]",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ]
+        },
+        "endIndex": 722,
+        "guid": "6b30d517-4989-42bc-b37c-63bce88c2720",
+        "startIndex": 556,
+        "text": "صحيح ذلك وأجزت رواية ما سأله ورواية ما يجوز لي روايته متلفظا بذلك في الرابع من شهر رجب الفرد سنة 827 كتبه محمد بن محمد بن محمد الجزري عفا الله عنهم حامدا ومصليا ومسلما",
+        "type": "signature_of_musmi"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi",
+            "reader"
+          ]
+        },
+        "endIndex": 190,
+        "guid": "cbe7170c-6e36-463c-987c-c17b51daf3d9",
+        "startIndex": 144,
+        "text": "شمس الد[ين] محمد بن محمد بن محمد الجزري الشافعي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "location": [
+            [
+              "iraq",
+              "baghdad"
+            ]
+          ]
+        },
+        "endIndex": 248,
+        "guid": "d8a8f879-66fa-4144-a4a9-f9e002aeb9c7",
+        "startIndex": 243,
+        "text": "بغداد ",
+        "type": "place"
+      }
+    ],
+    "text": "وفي آخره بخط شيخنا الإمام العلامة شيخ الشافعية أبي محمد خطا[ب] الغزاوي [في الأصل الغزواي] ما صورته الحمد لله رب العالمين [...] بعد أخبرنا الشيخ شمس الد[ين] محمد بن محمد بن محمد الجزري الشافعي بحديث الاتكاء والمصافحة من لفظه و[القارئات؟] [...] بغداد عليه في شهر رجب سنة 827 وقد أجازني رضي الله عنه ابتغاء الأجر جميع ما أجازني هذه القصيدة بأن أقرأها و[...] إجازة بشرطها المعتبر عند أهل الأثر وكتب خطا[ب] بن عمر بن مهنا الغز[اوي] غفر الله له ولوالديه ولجميع المسلمين أجمعين وصلى الله على سيدنا محـ[ـمد وآله] وصحبه بخط الشيخ شمس الدين [الجزري] رحمه الله تعالى صحيح ذلك وأجزت رواية ما سأله ورواية ما يجوز لي روايته متلفظا بذلك في الرابع من شهر رجب الفرد سنة 827 كتبه محمد بن محمد بن محمد الجزري عفا الله عنهم حامدا ومصليا ومسلما"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          true
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "يحيى بن شرف النووي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/90059668"
+        ],
+        "work_title": [
+          "كتاب الاذكار، حلية الأبرار"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1130"
+        ],
+        "folio_number": [
+          "214r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b110014300/f220.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b110014300/f220.item.r=%22Arabe%201130%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader",
+            "owner"
+          ]
+        },
+        "endIndex": 218,
+        "guid": "1a933be2-c462-4a36-a386-217a4dccf6ce",
+        "startIndex": 107,
+        "text": "شهاب الدين أبو العباس أحمد بن الشيخ الأجل كمال الدين أبي عبد الله محمد بن عباس بن جعوان الأنصاري الدمشقي الشافعي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi",
+            "writer"
+          ]
+        },
+        "endIndex": 510,
+        "guid": "2ebd5310-47fb-4687-9937-91b7330c723b",
+        "startIndex": 493,
+        "text": "يحيى بن شرف النووي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "12"
+          ],
+          "month": [
+            "5"
+          ],
+          "weekday": [
+            "Yawm al-thalatha"
+          ],
+          "year": [
+            "676"
+          ]
+        },
+        "endIndex": 433,
+        "guid": "af30ea00-4fa8-44a0-a375-48ecdfe759fe",
+        "startIndex": 373,
+        "text": "يوم الثلاثاء الثاني عشر من جمادى الأولى سنة ست وسبعين وستمائة",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "location": [
+            [
+              "bilad-al-sham",
+              "damascus"
+            ]
+          ]
+        },
+        "endIndex": 439,
+        "guid": "b8fdb5ba-fcd8-4b8d-b652-29a2bb5066f9",
+        "startIndex": 436,
+        "text": "دمشق",
+        "type": "place"
+      }
+    ],
+    "text": "صورة طبقة سماع بخط المؤلف رحمه الله\nسمع عليَّ جميع هذا الكتاب صاحبه الفقيه العالم الفاضل المحصِّل المُعتني شهاب الدين أبو العباس أحمد بن الشيخ الأجل كمال الدين أبي عبد الله محمد بن عباس بن جعوان الأنصاري الدمشقي الشافعي أدام الله [الكريم له] الخيرات وتولاه بالحسنات ولطف به في جميع أموره وبارك له في كل أحواله وقابل نسخته هذه معي [وأنا ممسك أصلي] حال السماع في مجالس آخرها يوم الثلاثاء الثاني عشر من جمادى الأولى سنة ست وسبعين وستمائة بدمشق [المحروسة] وأجزت له كل ما يجوز لي تسميعه كتبه مؤلفه يحيى بن شرف النووي عفا الله عنهم الحمد لله رب العالمين اللهم صلي على محمد وعلى آل محمد وسلم"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "يحيى بن شرف النووي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/90059668"
+        ],
+        "work_title": [
+          "حلية الأبرار وشعار الأخيار"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          ""
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "wip"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          "N. 1"
+        ],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1177"
+        ],
+        "folio_number": [
+          "196r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11001505c/f198.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11001505c/f198.item.r=%22Arabe%201177%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 73,
+        "guid": "55e92163-5d47-48ad-b96b-32cd085ab685",
+        "index": 1,
+        "isZeroPoint": false,
+        "startIndex": 54,
+        "text": "يوسف بن يونس الجبائي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "24"
+          ],
+          "month": [
+            "9"
+          ],
+          "year": [
+            "871"
+          ]
+        },
+        "endIndex": 29,
+        "guid": "defbd6a3-cd4b-41a7-9da6-7fd9bab35529",
+        "index": 2,
+        "isZeroPoint": false,
+        "startIndex": 14,
+        "text": "۲٤ رمضان سنة ٨٧۱",
+        "type": "date"
+      }
+    ],
+    "text": "بلغ السماع في ۲٤ رمضان سنة ٨٧۱ على مولانا شيخ الإسلام يوسف بن يونس الجبائي نفع الله به"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          true
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "يحيى بن شرف النووي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/90059668"
+        ],
+        "work_title": [
+          "حلية الأبرار وشعار الأخيار"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          "N. 2"
+        ],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1177"
+        ],
+        "folio_number": [
+          "196r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11001505c/f198.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11001505c/f198.item.r=%22Arabe%201177%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader",
+            "owner",
+            "sami"
+          ]
+        },
+        "endIndex": 235,
+        "guid": "7ead85b4-04a8-4999-bcd4-d414e7472f02",
+        "startIndex": 195,
+        "text": "نجم الدين أبو علي حسن بن [هارون] الهذباني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "3"
+          ],
+          "month": [
+            "3"
+          ],
+          "weekday": [
+            "Yawm al-khamis"
+          ],
+          "year": [
+            "668"
+          ]
+        },
+        "endIndex": 517,
+        "guid": "bf137c29-569a-4a66-a5e1-890fdf05e7e9",
+        "startIndex": 457,
+        "text": "يوم الخميس الثالث من شهر ربيع الأول [سنة ثمان وستين؟] وستماية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi",
+            "writer"
+          ]
+        },
+        "endIndex": 667,
+        "guid": "df8cfbd7-a6a3-4e45-b931-32e4a63b02ca",
+        "startIndex": 650,
+        "text": "يحيى بن شرف النووي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "location": [
+            [
+              "bilad-al-sham",
+              "damascus",
+              "dar_al-hadith_al-ashrafiya"
+            ]
+          ]
+        },
+        "endIndex": 544,
+        "guid": "ecf79438-3875-478a-b658-1649341f1222",
+        "startIndex": 520,
+        "text": "دار الحديث الأشرفية بدمشق",
+        "type": "place"
+      }
+    ],
+    "text": "وُجد في الأم المنقول منها ما مثاله\nشاهدت على الأصل المنقول منه ما مثاله قرأ عليَّ جميع هذا الكتاب [وهو] حلية الأبرار وشعاير الأخيار في الأذكار صاحبه [الفقيه] الفاضل المجتهد المحصِّل النبيه الورع نجم الدين أبو علي حسن بن [هارون] الهذباني ثم الدمشقي الشافعي وفقه الله الكريم لطاعته [وتولاه] بكرامته وأدامه على الخيرات وضاعف لديه الطاعات [والمحاسن] قراءة صحيحة محققة مجردة متقنة أكمل إتقان\nBNF, Arabe 1177, 196v\nوأنا ممسك أصلي بحالة قراءته بـ[ـمـجـ]ـالس آخرها يوم الخميس الثالث من شهر ربيع الأول [سنة ثمان وستين؟] وستماية بدار الحديث الأشرفية بدمشق حماها الله [الكريم] وسائر بلاد الإسلام وأهله آمين وأجزت له [جميع] ما يجوز لي روايته وتسميعه وكتبه مصنفه يحيى بن شرف النووي عفا الله عنه والحمد لله رب العالمين وصلواته على سيدنا محمد وآله"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "محمود بن عبد الرحمان الأصفهاني"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/47153387"
+        ],
+        "work_title": [
+          "مطالع الأنظار في شرح طوالع الأنوار"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1257"
+        ],
+        "folio_number": [
+          "139v"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11001337r/f144.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11001337r/f144.image.r=%22Arabe%201257%22"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {},
+        "endIndex": 775,
+        "guid": "38973f07-9236-4b86-8f51-7a154212d306",
+        "index": 3,
+        "isZeroPoint": false,
+        "startIndex": 606,
+        "text": "صحيح ذالك [هكذا في الأصل] وقد أجزته أن يقرئ جميع هاده [هكذا في الأصل] الكتب لمن شاء وأجزته بجميع ما يجوز لي وعني روايته والله أعلم كتبه الفقير أحمد الميلي المغربي المالكي",
+        "type": "signature_of_musmi"
+      },
+      {
+        "attributes": {
+          "role": [
+            "reader",
+            "writer"
+          ]
+        },
+        "endIndex": 73,
+        "guid": "582f9577-b30f-401b-80fc-1d8bcea36b6c",
+        "index": 5,
+        "isZeroPoint": false,
+        "startIndex": 49,
+        "text": "عمر المكي البلقاني الواعظ",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 195,
+        "guid": "fa3e15f5-15b0-4e54-bfd9-50f602518b39",
+        "index": 6,
+        "isZeroPoint": false,
+        "startIndex": 171,
+        "text": "شهاب الدين الميلي المالكي",
+        "type": "person"
+      }
+    ],
+    "text": "الحمد لله الموفق للصواب وبعد فقد قرأ كاتبه السيد عمر المكي البلقاني الواعظ هذا الكتاب وهو شرح الطوالع للأصفهاني من أوله إلى آخره على شيخ مشايخ الإسلام ملك العلماء الأعلام شهاب الدين الميلي المالكي قراءة بحث وتحقيق وتدقيق وقرأت عليه أيضًا كتاب معارج السالكين للإمام [الغزالي؟] قراءة بحث وتحقيق وجميع شرح جمع الجوامع للعراقي من أصول الفقه وجميع إرشاد إمام الحرمين من أصول [الدين] وجميع متن الصحايف من أصول الدين قراءة بحث وتحقيق وتدقيق وسألته فسح الله في أجله أن يجيزني بجميع هذه الكتب وبإقرائها وتدريسها لمن أشاء أين أشاء وسألته أيضًا أن يجزني بجميع ما يجوز له وعنه روايته والله أعلم  الحمد لله رب العالمين\nصحيح ذالك [هكذا في الأصل] وقد أجزته أن يقرئ جميع هاده [هكذا في الأصل] الكتب لمن شاء وأجزته بجميع ما يجوز لي وعني روايته والله أعلم كتبه الفقير أحمد الميلي المغربي المالكي"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "محمد بن يوسف السنوسي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/90044487"
+        ],
+        "work_title": [
+          "عمدة اهل التوفيق والتسديد في شرح"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1271"
+        ],
+        "folio_number": [
+          "178v"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000766q/f183.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000766q/f183.image.r=arabe%201271"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "role": [
+            "writer",
+            "musmi"
+          ]
+        },
+        "endIndex": 307,
+        "guid": "07f0cd2a-73ed-4bac-a8c8-4e2c761ca4fa",
+        "index": 10,
+        "isZeroPoint": false,
+        "startIndex": 257,
+        "text": "محمد بن أحمد بن عبد الله بن الحسين المغربي الورزازي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 154,
+        "guid": "e0c445e4-c5d5-40ab-964e-297b0243110a",
+        "index": 9,
+        "isZeroPoint": false,
+        "startIndex": 118,
+        "text": "أبو العباس الشيخ أحمد الخالدي الجوهري",
+        "type": "person"
+      }
+    ],
+    "text": "الحمد لله لما حضر مجلسنا على شرح الكبرى من أوله الى آخره قراءة دراية وتفهم العلامة الأجل الناسك الأمثل الفهامة الأفضل أبو العباس الشيخ أحمد الخالدي الجوهري أجزناه إجازة تامة بشرطها المعتبر ونسئله [كذا] منه دعاءه الصالح متى ذكرنا وكتبه الفقير الى الله تعالى محمد بن أحمد بن عبد الله بن الحسين المغربي الورزازي لطف الله به آمين."
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          true
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "أبو الفرج طاهر بن محمد بن عبد الرحيم بن نباتة"
+        ],
+        "author_viaf": [
+          ""
+        ],
+        "work_title": [
+          "خطبة النكاح"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1289"
+        ],
+        "folio_number": [
+          "224v"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000775p/f231.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000775p/f231.item.r=%22Arabe%201289%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 597,
+        "guid": "027012a8-937d-4d09-8050-b0a95a2fe99f",
+        "startIndex": 584,
+        "text": "أبي الفرج طاهر",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "copyist"
+          ]
+        },
+        "endIndex": 232,
+        "guid": "265d9f6f-f6b5-4146-b51e-e7f83b062821",
+        "startIndex": 227,
+        "text": "الكندي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "copyist"
+          ]
+        },
+        "endIndex": 29,
+        "guid": "43f3aad0-be12-48d3-9ef5-00329535a890",
+        "startIndex": 24,
+        "text": "الكندي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "writer",
+            "musmi"
+          ]
+        },
+        "endIndex": 824,
+        "guid": "453a49d1-f198-4246-9916-42b1b4402660",
+        "startIndex": 804,
+        "text": "يحيى بن طاهر بن نباتة",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 620,
+        "guid": "4967b72f-dcec-4b4e-ac63-6bec05545c0c",
+        "startIndex": 608,
+        "text": "أبي طاهر محمد",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 208,
+        "guid": "5302d99b-a268-43a3-b6ac-d38e8dc6b23f",
+        "startIndex": 159,
+        "text": "أبي إسحق إبراهيم بن محمد بن نبهان الغَنَوي الرَّقي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 337,
+        "guid": "614afcd0-db92-4ad7-b0f0-a475ce819e2b",
+        "startIndex": 296,
+        "text": "أبو إسحق إبراهيم بن نبهان الغَنَوي الرَّقي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi",
+            "writer"
+          ]
+        },
+        "endIndex": 144,
+        "guid": "cddf6e42-5c9b-4d6d-874a-746be1a52b1b",
+        "startIndex": 80,
+        "text": "أبي القاسم يحيى بن طاهر بن محمد بن عبد الرحيم بن إسماعيل بن نباتة",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 668,
+        "guid": "fd7fbe89-015a-459f-9ad4-1f9464ecb2db",
+        "startIndex": 631,
+        "text": "أبي يحيى عبد الرحيم عبد الرحيم المذكور",
+        "type": "person"
+      }
+    ],
+    "text": "على نسخة بهذه الخطب بخط الكندي عند آخر خطب أبي يحيى عبد الرحيم بن نباتة صورة خط أبي القاسم يحيى بن طاهر بن محمد بن عبد الرحيم بن إسماعيل بن نباتة للشيخ الصالح أبي إسحق إبراهيم بن محمد بن نبهان الغَنَوي الرَّقي رحمه الله ومن خط الكندي نُقل على نصه\nقرأ [في الأصل قراءَ] عليَّ الشيخ الفقيه الدَيِّن أبو إسحق إبراهيم بن نبهان الغَنَوي الرَّقي أحسن الله توفيقه وسهَّل إلى ما يُدْلف لديه طريقه جميع الخطب التي في هذه الأجزاء الثمانية التي هي من تصنيف جدي الأكبر أبي يحيى محمد بن عبد الرحيم بن محمد بن إسماعيل بن نباتة الفارقي رضي الله عنه وصححها عليَّ وصحَّ سماعه لها  [بحق] سماعي من والدي أبي الفرج طاهر عن والده أبي طاهر محمد عن والده أبي يحيى عبد الرحيم عبد الرحيم المذكور وأجزت أن يروي عني جميع ما يصح عنده بعد ذلك من تأليفه وتأليف جدي أبي طاهر ووالدي أبي الفرج وتأليفي إذا سَلُمَ من التصحيف والتحريف وكتب يحيى بن طاهر بن نباتة بخطه في ذي الحجة سنة [.......................]"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          true
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "أبو الفرج طاهر بن محمد بن عبد الرحيم بن نباتة"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "خطبة النكاح"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          "N. 1"
+        ],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1289"
+        ],
+        "folio_number": [
+          "225r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000775p/f232.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000775p/f232.item.r=%22Arabe%201289%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "location": [
+            [
+              "bilad-al-sham",
+              "damascus",
+              "safh_quasyun"
+            ]
+          ]
+        },
+        "endIndex": 360,
+        "guid": "0681f85f-299e-43da-a7ca-abbac8b7eb0d",
+        "startIndex": 341,
+        "text": "سفح قاسيون ظاهر دمشق",
+        "type": "place"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 161,
+        "guid": "23aea18d-3148-4a1b-8c27-dc646190237c",
+        "startIndex": 134,
+        "text": "أبي عمر محمد بن أحمد بن محمد",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 184,
+        "guid": "5a77ca64-322e-4ca6-b0f5-19643b962045",
+        "startIndex": 175,
+        "text": "عبد الرحمن",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "26"
+          ],
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "month": [
+            "1"
+          ],
+          "weekday": [
+            "Yawm al-sabt"
+          ],
+          "year": [
+            "603"
+          ]
+        },
+        "endIndex": 338,
+        "guid": "6721b6f4-aa73-4313-9818-2bc985ed194c",
+        "startIndex": 298,
+        "text": "يوم السبت سادس عشري محرم سنة ثلاث وستمائة",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 172,
+        "guid": "8083588d-0816-469f-bb07-4b046436bbfa",
+        "startIndex": 169,
+        "text": "أحمد",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 222,
+        "guid": "8248f311-fc9e-4e53-a513-d742ce5a4143",
+        "startIndex": 194,
+        "text": "ضياء الدين محمد بن عبد الواحد",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "writer"
+          ]
+        },
+        "endIndex": 272,
+        "guid": "97ea1aba-90b9-4a16-84bf-7ba215d83d6e",
+        "startIndex": 247,
+        "text": "أحمد بن عبد الملك بن عثمان",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 58,
+        "guid": "d3a2260b-fd6b-4736-bf1b-3eb348117f08",
+        "startIndex": 23,
+        "text": "أبي اليمن زيد بن الحسن بن زيد الكندي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 82,
+        "guid": "d56c4530-5dbb-46e2-8c6c-11f8d74e9a36",
+        "startIndex": 71,
+        "text": "نبهان الغنوي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 244,
+        "guid": "dadadedc-931f-4330-a9dd-971a40e152f7",
+        "startIndex": 234,
+        "text": "علي بن أحمد",
+        "type": "person"
+      }
+    ],
+    "text": "وسمع جميع هذه الخطب من أبي اليمن زيد بن الحسن بن زيد الكندي بروايته عن نبهان الغنوي سماعًا وإجازة على ما هو مبين أول هذه الخطب بقراءة أبي عمر محمد بن أحمد بن محمد ولداه أحمد وعبد الرحمن والحافظ ضياء الدين محمد بن عبد الواحد وابن أخيه علي بن أحمد وأحمد بن عبد الملك بن عثمان والخط له في مجالس آخرها يوم السبت سادس عشري محرم سنة ثلاث وستمائة بسفح قاسيون ظاهر دمشق والحمد لله."
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          true
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "أبو الفرج طاهر بن محمد بن عبد الرحيم بن نباتة"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "خطبة النكاح"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          "N. 2"
+        ],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1289"
+        ],
+        "folio_number": [
+          "225r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000775p/f232.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000775p/f232.item.r=%22Arabe%201289%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 63,
+        "guid": "62089a64-469e-46f9-8a97-96da5e0fe3dd",
+        "startIndex": 25,
+        "text": "بهاء الدين إبراهيم بن أبي اليسر التنوخي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 77,
+        "guid": "8079a34a-fda5-46aa-88a1-1548b42cd0f5",
+        "startIndex": 69,
+        "text": " إسماعيل ",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami",
+            "writer"
+          ]
+        },
+        "endIndex": 107,
+        "guid": "8d82296a-449c-48bd-838b-49d467e39718",
+        "startIndex": 79,
+        "text": "عبد الله بن عبد الواحد الحلبي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "21-30"
+          ],
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "month": [
+            "3"
+          ],
+          "year": [
+            "599"
+          ]
+        },
+        "endIndex": 187,
+        "guid": "98d95606-4727-4c14-b9d3-28cb78ad2b30",
+        "startIndex": 133,
+        "text": "العُشر الأخير من شهر ربيع الأول سنة تسع وتسعين وخمس مئة",
+        "type": "date"
+      }
+    ],
+    "text": "وسمعها منه بقراءة القاضي بهاء الدين إبراهيم بن أبي اليسر التنوخي ابنه إسماعيل وعبد الله بن عبد الواحد الحلبي والخط له في مجالس آخرها العُشر الأخير من شهر ربيع الأول سنة تسع وتسعين وخمس مئة"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          true
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "أبو الفرج طاهر بن محمد بن عبد الرحيم بن نباتة"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "خطبة النكاح"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "tagged"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          "N. 3"
+        ],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1289"
+        ],
+        "folio_number": [
+          "225r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000775p/f232.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000775p/f232.item.r=%22Arabe%201289%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 394,
+        "guid": "359dc267-69c8-4c68-9719-ea2e4856b83e",
+        "startIndex": 361,
+        "text": "أبو الفرج طاهر ابنا أبي الفضل محمد",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 98,
+        "guid": "4ebcb5cc-5fe3-4300-ac90-a127de3ef93e",
+        "startIndex": 48,
+        "text": "أبو إسحق إبراهيم بن أحمد بن إسماعيل بن فارس التميمي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 315,
+        "guid": "64723152-4e07-4010-90a4-56146fde4a82",
+        "startIndex": 282,
+        "text": "أبو العباس أحمد بن أبي طاهر الكحال",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 358,
+        "guid": "9396aacd-6c60-4b43-9a7c-072a0139cce7",
+        "startIndex": 342,
+        "text": "أبو عبد الله محمد",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 46,
+        "guid": "a16f2913-eb6d-4245-ba10-6fd4777e3c1a",
+        "startIndex": 18,
+        "text": "أبي الحسن علي بن مظفر النُشبي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "writer"
+          ]
+        },
+        "endIndex": 445,
+        "guid": "a871268b-ed98-477f-8c89-85e475055156",
+        "startIndex": 410,
+        "text": "عبد الرحمن بن سالم بن يحيى الأنباري ",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 279,
+        "guid": "b6bd819e-e1d3-46fb-ab17-31ec2cb8dc7e",
+        "startIndex": 212,
+        "text": "أبو بكر عبد الرحمن ابنا أبي العباس أحمد بن محمد بن هبة الله الشيرازي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 192,
+        "guid": "c00361d0-9cf9-452d-a86c-75208abe0c43",
+        "startIndex": 101,
+        "text": "أبو عبد الله محمد بن الإمام عماد الدين أبي إسحق إبراهيم بن عبد الواحد بن علي بن سرور المقدسي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "other"
+          ]
+        },
+        "endIndex": 611,
+        "guid": "d33885f8-fab8-429b-8c27-a7c3979e0901",
+        "startIndex": 595,
+        "text": "علي بن عبد الكافي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "copyist"
+          ]
+        },
+        "endIndex": 558,
+        "guid": "d5298323-8fd9-445c-b8bc-ea81ff32da30",
+        "startIndex": 538,
+        "text": "علي بن العطار الشافعي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 329,
+        "guid": "dfa74227-552a-4963-836a-591bb26b1a51",
+        "startIndex": 323,
+        "text": "إبراهيم",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "7"
+          ],
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "month": [
+            "4"
+          ],
+          "weekday": [
+            "Yawm al-thalatha"
+          ],
+          "year": [
+            "610"
+          ]
+        },
+        "endIndex": 516,
+        "guid": "e5e26b5f-e9ee-4770-af8f-20dd599e7520",
+        "startIndex": 469,
+        "text": "يوم الثلاثاء سابع شهر ربيع الآخر سنة عشر وستمائة",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 209,
+        "guid": "f439047f-73ec-468b-9858-9d89cf2e4b3b",
+        "startIndex": 195,
+        "text": "أبو المظفر يحيى",
+        "type": "person"
+      }
+    ],
+    "text": "وسمعها منه بقراءة أبي الحسن علي بن مظفر النُشبي أبو إسحق إبراهيم بن أحمد بن إسماعيل بن فارس التميمي وأبو عبد الله محمد بن الإمام عماد الدين أبي إسحق إبراهيم بن عبد الواحد بن علي بن سرور المقدسي وأبو المظفر يحيى وأبو بكر عبد الرحمن ابنا أبي العباس أحمد بن محمد بن هبة الله الشيرازي وأبو العباس أحمد بن أبي طاهر الكحال وولده إبراهيم وابنا أخيه أبو عبد الله محمد وأبو الفرج طاهر ابنا أبي الفضل محمد ومثبت الأسماء عبد الرحمن بن سالم بن يحيى الأنباري وصح ذلك في مجالس آخرها يوم الثلاثاء سابع شهر ربيع الآخر سنة عشر وستمائة نقله من خطه مختصرًا علي بن العطار الشافعي عفا الله عنهما ونقلت الأولين من خط علي بن عبد الكافي"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "أبو الفرج طاهر بن محمد بن عبد الرحيم بن نباتة"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "خطبة النكاح"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          "N. 4"
+        ],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1289"
+        ],
+        "folio_number": [
+          "225r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000775p/f232.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000775p/f232.item.r=%22Arabe%201289%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 931,
+        "guid": "04240556-e232-4d27-ab2b-63e77591f498",
+        "startIndex": 893,
+        "text": "أحمد بن جمال الدين محمد بن محمود الجوخي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 1461,
+        "guid": "075dc076-7a51-4307-953d-86864343320d",
+        "startIndex": 1430,
+        "text": "إبراهيم بن محمد بن يحيى الصنهاجي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 666,
+        "guid": "13897628-26cb-428f-b539-9d6b7c1d0e9c",
+        "startIndex": 616,
+        "text": "محمد بن أحمد ومجد الدين محمد بن محمد بن علي الصيرفي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 1679,
+        "guid": "2f6f58a2-6be8-4a53-afd6-8cee4cc6b871",
+        "startIndex": 1676,
+        "text": "يحيى",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 229,
+        "guid": "326fddc8-5a88-4cff-b109-5d8c65d2569b",
+        "startIndex": 223,
+        "text": "الكندي ",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 336,
+        "guid": "46f7d05b-180b-4642-9e22-4f4c874cc1b7",
+        "startIndex": 285,
+        "text": "نجم الدين أبي عمران موسى بن إبراهيم بن يحيى الشقراوي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 1567,
+        "guid": "582f37b9-e5a4-4f19-8031-81bac31de865",
+        "startIndex": 1565,
+        "text": "علي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 1809,
+        "guid": "64ef5780-9062-4ba2-9fb1-f5f2aafd2a1a",
+        "startIndex": 1806,
+        "text": "أحمد",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "writer"
+          ]
+        },
+        "endIndex": 1899,
+        "guid": "658f6d0d-8f94-420d-804b-196acc13e082",
+        "startIndex": 1861,
+        "text": "علي بن إبراهيم بن داود بن سلمان الشافعي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 438,
+        "guid": "6f540162-d8d2-43b0-a802-d7034c7c3ba1",
+        "startIndex": 398,
+        "text": "شمس الدين محمد بن إبراهيم بن يحيى المالكي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 1199,
+        "guid": "6f9bed71-75d7-4392-9b3b-07a38d40c74c",
+        "startIndex": 1171,
+        "text": "محمد بن سليمان بن داود الجزري",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 530,
+        "guid": "6fa12558-8b74-41af-9554-9e202cccbec1",
+        "startIndex": 490,
+        "text": "محيي الدين يحيى بن [رامس؟] بن نجم الجعفري",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 1573,
+        "guid": "82501915-83bd-4f13-97ea-b951834c89bf",
+        "startIndex": 1570,
+        "text": "محمد",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 690,
+        "guid": "8bd048a7-6347-420a-8a0f-a7c5103004b2",
+        "startIndex": 669,
+        "text": "منصور بن إسحق بن منصور",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 569,
+        "guid": "8ce5b090-a638-40ee-93ca-f5da06c2a33b",
+        "startIndex": 539,
+        "text": "رسلان بن حيدر بن رسلان البغدادي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 1132,
+        "guid": "9ae7816b-267a-483a-81a1-f9e266b3cc22",
+        "startIndex": 1089,
+        "text": "محمد بن أحمد بن عبد الرحمن بن عيَّاش الصالحي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 1524,
+        "guid": "9ea86edf-5e2d-4c84-b11b-bbf8a4470c65",
+        "startIndex": 1497,
+        "text": "إدريس بن قطب بن أولمش الرومي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 773,
+        "guid": "ae4ad839-2843-4531-b1fa-d0197dbd4bdd",
+        "startIndex": 723,
+        "text": "كمال الدين أبو القاسم أحمد بن محمد بن محمد الشيرازي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 943,
+        "guid": "afb207a4-c3ad-4b8e-afe8-182721d8e694",
+        "startIndex": 939,
+        "text": "كافور",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 1333,
+        "guid": "b8b00be4-b4be-4723-893c-443def0cbbc2",
+        "startIndex": 1300,
+        "text": "عمر بن إسماعيل بن إبراهيم السنجاري",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 860,
+        "guid": "c3a50e3a-7b41-4102-900e-579a3377928f",
+        "startIndex": 819,
+        "text": "ناصر الدين عمر بن عبد المنعم بن عمر القواس",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 181,
+        "guid": "c8cb6e65-f611-4f07-958a-c976c0efa84d",
+        "startIndex": 129,
+        "text": "فخر الدين أبي الحسن علي بن أحمد بن عبد الواحد المقدسي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 604,
+        "guid": "cd458402-9b32-403b-8573-a78da2c157c1",
+        "startIndex": 572,
+        "text": "عبد الرحمن بن علي بن أحمد الحجاوي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 1017,
+        "guid": "d50f8b53-bc0b-4808-9962-4695fed98bcc",
+        "startIndex": 968,
+        "text": "صفي الدين محمود بن أبي بكر بن محمد بن حامد الأرموي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 1761,
+        "guid": "d513f3c7-9155-471b-a863-627a1b96c480",
+        "startIndex": 1731,
+        "text": "[...] بن عثمان بن محمد الاعزازي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 1259,
+        "guid": "e018f5fb-dbc9-4ba6-aba8-bdcd8dc7acef",
+        "startIndex": 1231,
+        "text": "محمد بن محمد بن يحيى الشيرازي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 395,
+        "guid": "e651db6a-31e2-4b7b-b6af-d71a9399d432",
+        "startIndex": 339,
+        "text": "شرف الدين عبد الحميد بن محمد بن محمد بن هبة الله الشيرازي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 1409,
+        "guid": "ebf9b7ba-5179-479e-bce8-2eda371f381e",
+        "startIndex": 1383,
+        "text": "بن عمار بن هبة الله الرسعني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 487,
+        "guid": "f2a99cd4-1223-48dc-ab4e-9cab191f6366",
+        "startIndex": 441,
+        "text": "تقي الدين عبد الحميد بن أحمد بن إبراهيم الدمشقي",
+        "type": "person"
+      }
+    ],
+    "text": "بلغت سماعًا لجميع هذه الخطب على الشيخ الإمام العالم العامل الفاضل المسند مُلحق الأصاغر بالأكابر رحلة الوقت بقية السلف طراز الخلف فخر الدين أبي الحسن علي بن أحمد بن عبد الواحد المقدسي أدام الله بركته بسماعه منقولًا أعلاه من الكندي بسنده أوله بقراءة الشيخ الإمام العالم المُحدِّث الفاضل نجم الدين أبي عمران موسى بن إبراهيم بن يحيى الشقراوي وشرف الدين عبد الحميد بن محمد بن محمد بن هبة الله الشيرازي وشمس الدين محمد بن إبراهيم بن يحيى المالكي وتقي الدين عبد الحميد بن أحمد بن إبراهيم الدمشقي ومحيي الدين يحيى بن [رامس؟] بن نجم الجعفري والشيخ رسلان بن حيدر بن رسلان البغدادي وعبد الرحمن بن علي بن أحمد الحجاوي وابن أخيه محمد بن أحمد ومجد الدين محمد بن محمد بن علي الصيرفي ومنصور بن إسحق بن منصور وسمع الجميع خلا الميعاد السادس كمال الدين أبو القاسم أحمد بن محمد بن محمد الشيرازي وسمع الجميع خلا الميعاد الخامس شيخنا المسند ناصر الدين عمر بن عبد المنعم بن عمر القواس وسمع الجميع خلا الميعاد العاشر أحمد بن جمال الدين محمد بن محمود الجوخي وفتاه كافور ثم أعاد لهما ما فاتهما صفي الدين محمود بن أبي بكر بن محمد بن حامد الأرموي بعد ذلك بنحو سنتين وكمل لهما سماع جميع الكتاب وسمع جميع الكتاب كاملًا محمد بن أحمد بن عبد الرحمن بن عيَّاش الصالحي وسمع الجميع خلا الميعاد الثاني الشيخ محمد بن سليمان بن داود الجزري وسمع الجميع خلا الأول والسابع محمد بن محمد بن يحيى الشيرازي وسمع الجميع خلا الرابع والتاسع والعاشر عمر بن إسماعيل بن إبراهيم السنجاري وسمع الميعاد الأول والثالث إلى آخر السادس [...] بن عمار بن هبة الله الرسعني وسمع الأول والثاني إبراهيم بن محمد بن يحيى الصنهاجي وسمع الأول والسابع إلى آخر الكتاب إدريس بن قطب بن أولمش الرومي وسمع الجميع خلا الميعاد الرابع والخامس علي ومحمد ابنا [القاضي؟] [عماد؟] الدين محمد بن عبد القادر الأنصاري وسمع الميعاد الثاني والثالث أخوهما لأبويهما يحيى وسمع من أول الثاني إلى آخر الرابع والميعاد السادس [...] بن عثمان بن محمد الاعزازي وسمع الجميع خلا الثالث [...] وسمع ذلك أخوه أحمد خلا الميعاد الثاني وصح ذلك وثبت بالجامع [...] كتب علي بن إبراهيم بن داود بن سلمان الشافعي عفا الله عنه حامدًا الله تعالى ومصليًا ومسلمًا"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "إبراهيم بن محمود الآقسرائي الشاذلي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/261321728"
+        ],
+        "work_title": [
+          "نفحات الصفا بالسول لشرح أصول مقدمات الوصول"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1376"
+        ],
+        "folio_number": [
+          "117v"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b110007351/f120.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b110007351/f120.image.r=%22Arabe%201367%22"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {},
+        "endIndex": 600,
+        "guid": "7d02c6c6-a3f5-4e2b-abfc-13bb91843f4c",
+        "index": 5,
+        "isZeroPoint": false,
+        "startIndex": 541,
+        "text": "صحيح ذلك كتبه إبراهيم بن محمود الشاذلي المواهبي عفا الله عنه",
+        "type": "signature_of_musmi"
+      },
+      {
+        "attributes": {
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 340,
+        "guid": "b0b73b5c-73da-4db3-8374-009c2761184c",
+        "index": 4,
+        "isZeroPoint": false,
+        "startIndex": 315,
+        "text": "أبي العباس الأحمدي الشافعي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 140,
+        "guid": "bcc8a568-75e3-4a0d-b22c-86af06d061fa",
+        "index": 4,
+        "isZeroPoint": false,
+        "startIndex": 98,
+        "text": "أبو الطيب أبي إسحق إبراهيم الشاذلي المواهبي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "24"
+          ],
+          "month": [
+            "4"
+          ],
+          "year": [
+            "906"
+          ]
+        },
+        "endIndex": 498,
+        "guid": "da9f3e90-e439-46a2-b317-4febd54dd0f7",
+        "index": 2,
+        "isZeroPoint": false,
+        "startIndex": 461,
+        "text": "رابع عشرين ربيع الآخر عام ستة وتسعماية",
+        "type": "date"
+      }
+    ],
+    "text": "بلغ قراءة وسماعًا على منشيه سيدنا ومولانا الأستاذ العارف بالله تعالى مربي المريدين ومرشد السالكين أبو الطيب أبي إسحق إبراهيم الشاذلي المواهبي طريقة الأشعري مذهبًا واعتقادًا أعاد الله علينا من بركاته وبركات علومه في الدين والدنيا والآخرة بقراءة سيدنا الشيخ العالم العلامة المفنن ذي التواليف المعدة والتصانيف العديدة أبي العباس الأحمدي الشافعي قراءة مشتملة الأطناب والتحقيق والتحرير و[الريبة؟] والتعليل حققنا الله بحقائقها وحررنا برقائقها وكل محب مريد وكان الختم رابع عشرين ربيع الآخر عام ستة وتسعماية وصلى الله على سيدنا محمد وآله وصحبه وسلم\nصحيح ذلك كتبه إبراهيم بن محمود الشاذلي المواهبي عفا الله عنه"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "عبد الله بن أحمد بن قدامه المقدسي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/21054589"
+        ],
+        "work_title": [
+          "كتاب التوابين"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "tagged"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1384"
+        ],
+        "folio_number": [
+          "109r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f113.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f113.item.r=%22Arabe%201384%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "role": [
+            "writer",
+            "reader"
+          ]
+        },
+        "endIndex": 165,
+        "guid": "0080dc59-ed1f-4f9c-80fb-09d66693692c",
+        "index": 1,
+        "isZeroPoint": false,
+        "startIndex": 141,
+        "text": "يوسف بن حسن بن عبد الهادي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "17"
+          ],
+          "month": [
+            "1"
+          ],
+          "weekday": [
+            "Yawm al-ithnayn"
+          ],
+          "year": [
+            "870"
+          ]
+        },
+        "endIndex": 128,
+        "guid": "ce693e61-9b65-4824-a85b-6e7d75fc6de2",
+        "index": 1,
+        "isZeroPoint": false,
+        "startIndex": 72,
+        "text": "يوم الاثنين سابع عشر شهر الله المحرم سنة سبعين وثمان ماية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 51,
+        "guid": "d5a93e1c-b23f-4d64-bc56-3892d7455dcb",
+        "index": 2,
+        "isZeroPoint": false,
+        "startIndex": 31,
+        "text": "شهاب الدين بن الشريفة",
+        "type": "person"
+      }
+    ],
+    "text": "قرأت من أوله إلى هنا على الشيخ شهاب الدين بن الشريفة في ستة مجالس آخرها يوم الاثنين سابع عشر شهر الله المحرم سنة سبعين وثمان ماية وأجاز وكتب يوسف بن حسن بن عبد الهادي"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "عبد الله بن أحمد بن قدامه المقدسي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/21054589"
+        ],
+        "work_title": [
+          "كتاب التوابين"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          "N. 1"
+        ],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1384"
+        ],
+        "folio_number": [
+          "146r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f150.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f150.item.r=%22Arabe%201384%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 519,
+        "guid": "1d93eecb-20ad-4c98-8ab9-fcb234189806",
+        "startIndex": 510,
+        "text": "موفق الدين",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "28"
+          ],
+          "month": [
+            "4"
+          ],
+          "year": [
+            "857"
+          ]
+        },
+        "endIndex": 599,
+        "guid": "2b519001-6370-4565-ac90-6f99328cc1da",
+        "startIndex": 549,
+        "text": "ثامن عشرين شهر ربيع الآخر سنة سبع وخمسين وثمان ماية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 470,
+        "guid": "2efa3d82-7f6e-456e-b70a-b0bbb6651eea",
+        "startIndex": 449,
+        "text": "شمس الدين بن [المحسن؟]",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 158,
+        "guid": "3a66955f-ec3d-499a-b877-7adef5b3aa9a",
+        "startIndex": 152,
+        "text": "أبو بكر",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 275,
+        "guid": "769f8773-81c9-4760-a3bb-807d25c54e64",
+        "startIndex": 263,
+        "text": "أم الخير بركة",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 297,
+        "guid": "9f3c3ff7-bff8-4bdb-a2ca-73ae2277c1ef",
+        "startIndex": 283,
+        "text": "أيملك بنت أحمد ",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 230,
+        "guid": "b73d1f1a-55b6-4510-8aab-72bce6760d52",
+        "startIndex": 226,
+        "text": "خديجة",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 260,
+        "guid": "bf504e5a-46ef-46e2-a41f-3acd483d9959",
+        "startIndex": 251,
+        "text": "عبد الوهاب",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 481,
+        "guid": "c7e6835b-e293-4807-b792-cdcf658cb890",
+        "startIndex": 475,
+        "text": "البالسي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 492,
+        "guid": "d1c4fc18-76b4-42fe-a989-ffd23ac31aeb",
+        "startIndex": 486,
+        "text": "الواسطي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 115,
+        "guid": "e00632e0-692f-4240-8221-74a86636869c",
+        "startIndex": 49,
+        "text": "جمال الدين يوسف بن بدر الدين الحسن بن شهاب الدين أحمد بن عبد الهادي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "writer",
+            "musmi"
+          ]
+        },
+        "endIndex": 624,
+        "guid": "f022cbbb-3608-4f1e-802e-62b803dc4ddf",
+        "startIndex": 606,
+        "text": "أحمد بن هلال الأزدي",
+        "type": "person"
+      }
+    ],
+    "text": "│سمع عليَّ│الحمد لله بلغ قراءة عليَّ مالكه يومئذ جمال الدين يوسف بن بدر الدين الحسن بن شهاب الدين أحمد بن عبد الهادي في سبع [كذا] مجالس وسمع أخوه شقيقه أبو بكر الجزؤ الأول وسمع المجلس الأخير جماعة منهم أخيه أبو بكر وأخته الست خديجة وحضر ولدا المُسمِع عبد الوهاب وأم الخير بركة وسمعت أيملك بنت أحمد زوجة عبد الرحمن ولد المسمع وأذنت لهم أن يرو[و]ا عني جميع ما يجوز لي وعني روايـ[ـتـ]ـه المعتبرة عند أهل الحديث وسماع كاتبه لهاذا [كذا] الكتاب على الشيخ شمس الدين بن [المحسن؟] عن البالسي عن الواسطي عن المؤلف الشيخ موفق الدين رحمه الله تعالى وذلك بتاريخ ثامن عشرين شهر ربيع الآخر سنة سبع وخمسين وثمان ماية\nكتبه أحمد بن هلال الأزدي عفا الله عنه"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "عبد الله بن أحمد بن قدامه المقدسي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/261321728"
+        ],
+        "work_title": [
+          "كتاب التوابين"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          "N. 2"
+        ],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1384"
+        ],
+        "folio_number": [
+          "146r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f150.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f150.item.r=%22Arabe%201384%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "day": [
+            "19"
+          ],
+          "month": [
+            "1"
+          ],
+          "weekday": [
+            "Yawm al-arba'a"
+          ],
+          "year": [
+            "870"
+          ]
+        },
+        "endIndex": 362,
+        "guid": "72cb8518-dcd9-47cd-99bb-85429b5f987c",
+        "index": 1,
+        "isZeroPoint": false,
+        "startIndex": 305,
+        "text": "يوم الأربعاء تاسع عشر شهر الله المحرم سنة سبعين وثمان ماية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 51,
+        "guid": "7859ed4f-e589-49d5-ab8c-101665bf8b26",
+        "index": 1,
+        "isZeroPoint": false,
+        "startIndex": 31,
+        "text": "شهاب الدين بن الشريفة",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 192,
+        "guid": "80cfdec9-4c17-4e24-99d2-6e1784426907",
+        "index": 6,
+        "isZeroPoint": false,
+        "startIndex": 182,
+        "text": "ابن أبي عمر",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 268,
+        "guid": "9df07391-52e2-432f-8e52-5ddcda3376e8",
+        "index": 7,
+        "isZeroPoint": false,
+        "startIndex": 259,
+        "text": "موفق الدين",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 133,
+        "guid": "a22d47c6-d86b-4082-b6d5-36e6e9fa5827",
+        "index": 5,
+        "isZeroPoint": false,
+        "startIndex": 114,
+        "text": "العماد بن عبد الهادي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 74,
+        "guid": "a24a3abf-1d83-4e05-b789-d332fa1abf1e",
+        "index": 2,
+        "isZeroPoint": false,
+        "startIndex": 64,
+        "text": "ابن البالسي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 111,
+        "guid": "d492cb01-8f85-4b2b-8f4c-752ffbde5db8",
+        "index": 4,
+        "isZeroPoint": false,
+        "startIndex": 92,
+        "text": "علي بن أحمد المرداوي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "reader",
+            "writer"
+          ]
+        },
+        "endIndex": 400,
+        "guid": "e338122a-08ae-4032-8cbc-a1f93c6c7a7c",
+        "index": 8,
+        "isZeroPoint": false,
+        "startIndex": 375,
+        "text": "يوسف بن حسن ابن عبد الهادي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 89,
+        "guid": "f57c22fe-cef3-482d-ab46-69805b0c4f2b",
+        "index": 3,
+        "isZeroPoint": false,
+        "startIndex": 77,
+        "text": "ابن الحرستاني",
+        "type": "person"
+      }
+    ],
+    "text": "قرأت جميع هذا الكتاب على الشيخ شهاب الدين بن الشريفة بإجازته من ابن البالسي وابن الحرستاني وعلي بن أحمد المرداوي والعماد بن عبد الهادي وغيرهم بإجازتهم أظن وسماع بعضهم من شيخ الإسلام ابن أبي عمر وغيره بإجازتهم أظن وقراءة بعضهم وسماع بعضهم من مصنفه شيخ الإسلام موفق الدين وصح ذلك وثبت في ثمانية مجالس آخرها يوم الأربعاء تاسع عشر شهر الله المحرم سنة سبعين وثمان ماية وأجاز وكتب يوسف بن حسن ابن عبد الهادي"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "عبد الله بن أحمد بن قدامه المقدسي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/261321728"
+        ],
+        "work_title": [
+          "كتاب التوابين"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "wip"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          "N. 1"
+        ],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1384"
+        ],
+        "folio_number": [
+          "146v"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f151.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f151.item.r=%22Arabe%201384%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "role": [
+            "musmi",
+            "writer"
+          ]
+        },
+        "endIndex": 308,
+        "guid": "153adea6-3950-4bdb-96a2-b827ad655cc7",
+        "index": 3,
+        "isZeroPoint": false,
+        "startIndex": 270,
+        "text": "محمد ابن محيي الدين محمد الحنبلي البعلي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "weekday": [
+            "Yawm al-juma"
+          ],
+          "year": [
+            "858"
+          ]
+        },
+        "endIndex": 204,
+        "guid": "6bb33228-ca92-4490-9b32-d67357e7f5ff",
+        "index": 1,
+        "isZeroPoint": false,
+        "startIndex": 153,
+        "text": "نهار الجمعة [...] من شهور سنة ثمان وخمسين وثمان ماية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 117,
+        "guid": "f6d5130d-8c55-4a0a-8e42-dda20c52e9d9",
+        "index": 1,
+        "isZeroPoint": false,
+        "startIndex": 59,
+        "text": "يوسف ابن بدر الدين [حسن ابن شهاب] الدين أحمد ابن عبد الهادي",
+        "type": "person"
+      }
+    ],
+    "text": "الحمد لله\nبلغ قراءة هذا الكتاب العبد الفقير إلى الله تعالى يوسف ابن بدر الدين [حسن ابن شهاب] الدين أحمد ابن عبد الهادي قراءة عليَّ في مجالس ثمانية آخرها نهار الجمعة [...] من شهور سنة ثمان وخمسين وثمان ماية وأجزت له رواية ما يجوز [لي] روايته المعتبرة عند أهل الحديث كتبه محمد ابن محيي الدين محمد الحنبلي البعلي بلدا والحمد لله وحده والمنة [وصلى] الله على سيدنا محمد وعلى آله وصحبه وسلم."
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "عبد الله بن أحمد بن قدامه المقدسي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/261321728"
+        ],
+        "work_title": [
+          "كتاب التوابين"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          "N. 2"
+        ],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1384"
+        ],
+        "folio_number": [
+          "146v"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f151.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f151.item.r=%22Arabe%201384%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "role": [
+            "musmi",
+            "writer"
+          ]
+        },
+        "endIndex": 351,
+        "guid": "58ff7831-f704-46ac-9774-a72da07f5727",
+        "index": 3,
+        "isZeroPoint": false,
+        "startIndex": 300,
+        "text": "يوسف ابن حسن ابن أحمد ابن عبد الهادي المقدسي الحنبلي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 235,
+        "guid": "8c98508e-ada9-471d-abf2-2dfec68ad73f",
+        "index": 4,
+        "isZeroPoint": false,
+        "startIndex": 210,
+        "text": "شهاب الدين ابن هلال الأزدي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "5"
+          ],
+          "month": [
+            "2"
+          ],
+          "year": [
+            "861"
+          ]
+        },
+        "endIndex": 100,
+        "guid": "8ec9f9d0-cc28-4e6b-8a92-405bb18ce749",
+        "index": 3,
+        "isZeroPoint": false,
+        "startIndex": 53,
+        "text": "الخميس من شهر صفر سنة أحد [كذا] وستين وثمان ماية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "role": [
+            "reader"
+          ]
+        },
+        "endIndex": 173,
+        "guid": "e55c7f85-a999-4316-91f6-485fc6927568",
+        "index": 1,
+        "isZeroPoint": false,
+        "startIndex": 130,
+        "text": "حسن ابن علي بن مفرج المقدسي الحنبلي المرداوي",
+        "type": "person"
+      }
+    ],
+    "text": "قرأ عليَّ جميع كتاب التوابين في سبع مجالس آخرها ليلة الخميس من شهر صفر سنة أحد [كذا] وستين وثمان ماية الشيخ الصالح المشتغل المحصل حسن ابن علي بن مفرج المقدسي الحنبلي المرداوي وذلك بسماعي له على على[مكرر] الشيخ شهاب الدين ابن هلال الأزدي وصح ذلك وأذنت له أن يروي عني جميع ما لي وعني روايته بشرطه وكتب يوسف ابن حسن ابن أحمد ابن عبد الهادي المقدسي الحنبلي عفا الله عنه"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "عبد الله بن أحمد بن قدامه المقدسي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/261321728"
+        ],
+        "work_title": [
+          "كتاب التوابين"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          "Aydogan kars"
+        ],
+        "date_status": [
+          "wip"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "wip"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          "N. 3"
+        ],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1384"
+        ],
+        "folio_number": [
+          "146v"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f151.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f151.item.r=%22Arabe%201384%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 230,
+        "guid": "063db4c5-10c2-4a23-9caa-79fedf3ad4f7",
+        "startIndex": 178,
+        "text": "أبو الفرج عبد الرحمن بن [محمد] ابن عبد الحميد المقدسي",
+        "type": "person"
+      },
+      {
+        "attributes": {},
+        "endIndex": 414,
+        "guid": "964f7845-ed1b-4172-85c7-ac97230e0a79",
+        "startIndex": 373,
+        "text": "صحيح ذلك [وكتب شهاب الدين ابن زيد الحنبلي]",
+        "type": "signature_of_musmi"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 165,
+        "guid": "a647ad8c-83df-49c8-a0c2-4ecf8a7e856b",
+        "startIndex": 132,
+        "text": "أبي الفر[ج ؟] عبد الرحمن بن طلوبغا",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 370,
+        "guid": "dd740fd5-2912-4eb0-a4ce-472a56374a56",
+        "startIndex": 363,
+        "text": "المرداوي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 288,
+        "guid": "e610a27d-5976-4879-8229-864f9b9cf520",
+        "startIndex": 233,
+        "text": "أم عبد الله زينب بنت إسماعيل [بن إبراهيم] بن ركاب الخباز",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 112,
+        "guid": "f88b038f-1460-4dd2-9b3c-54cf57847576",
+        "startIndex": 87,
+        "text": "شهاب الدين ابن زيد الحنبلي",
+        "type": "person"
+      }
+    ],
+    "text": "سمع جميع كتاب المتحابين [كذا والصواب التوابين] على الشيخ الإمام العلامة [شيخ الإسلام؟] شهاب الدين ابن زيد الحنبلي بسماعه على المسند أبي الفر[ج ؟] عبد الرحمن بن طلوبغا قال أخبرنا أبو الفرج عبد الرحمن بن [محمد] ابن عبد الحميد المقدسي وأم عبد الله زينب بنت إسماعيل [بن إبراهيم] بن ركاب الخباز حضورًا في الثانية متصلًا [....] إلى باب منازل المتحابين [...] وسمع [...] المرداوي. صحيح ذلك [وكتب شهاب الدين ابن زيد الحنبلي]"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "عبد الله بن أحمد بن قدامه المقدسي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/261321728"
+        ],
+        "work_title": [
+          "كتاب التوابين"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "tagged"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1384"
+        ],
+        "folio_number": [
+          "21r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f26.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f26.item.r=%22Arabe%201384%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "day": [
+            "10"
+          ],
+          "month": [
+            "1"
+          ],
+          "weekday": [
+            "Yawm al-ithnayn"
+          ],
+          "year": [
+            "870"
+          ]
+        },
+        "endIndex": 160,
+        "guid": "243beb51-92d1-46b6-a68b-737d87e0cf8c",
+        "index": 1,
+        "isZeroPoint": false,
+        "startIndex": 108,
+        "text": "يوم الاثنين عاشر شهر الله المحرم سنة سبعين وثمان ماية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 51,
+        "guid": "5ceb6df0-372e-4681-9c6e-7a59b1b17e66",
+        "index": 2,
+        "isZeroPoint": false,
+        "startIndex": 31,
+        "text": "شهاب الدين بن الشريفة",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "reader",
+            "writer"
+          ]
+        },
+        "endIndex": 224,
+        "guid": "68bc5238-7bf2-4247-b88a-ae49d779d5a9",
+        "index": 3,
+        "isZeroPoint": false,
+        "startIndex": 200,
+        "text": "يوسف بن حسن بن عبد الهادي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "location": [
+            [
+              "bilad-al-sham",
+              "damascus",
+              "umariya_madrasa"
+            ]
+          ]
+        },
+        "endIndex": 187,
+        "guid": "9a22c4d1-38ac-4fed-b6b5-bdb3465e86dc",
+        "index": 2,
+        "isZeroPoint": false,
+        "startIndex": 163,
+        "text": "مدرسة شيخ الإسلام أبي عمر",
+        "type": "place"
+      }
+    ],
+    "text": "قرأت من أوله إلى هنا على الشيخ شهاب الدين بن الشريفة عن المشايخ الثلاثة إجازة وصح ذلك وثبت في مجلسين آخرهما يوم الاثنين عاشر شهر الله المحرم سنة سبعين وثمان ماية بمدرسة شيخ الإسلام أبي عمر وأجاز وكتب يوسف بن حسن بن عبد الهادي"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "عبد الله بن أحمد بن قدامه المقدسي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/261321728"
+        ],
+        "work_title": [
+          "كتاب التوابين"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1384"
+        ],
+        "folio_number": [
+          "41r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f45.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f45.item.r=%22Arabe%201384%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "day": [
+            "11"
+          ],
+          "month": [
+            "1"
+          ],
+          "weekday": [
+            "Yawm al-thalatha"
+          ],
+          "year": [
+            "870"
+          ]
+        },
+        "endIndex": 169,
+        "guid": "277d6f04-0c10-4975-ab47-fb6067d28da3",
+        "index": 2,
+        "isZeroPoint": false,
+        "startIndex": 112,
+        "text": "يوم الثلاثاء حادي عشر شهر الله المحرم سنة سبعين وثمان ماية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "role": [
+            "writer",
+            "reader"
+          ]
+        },
+        "endIndex": 234,
+        "guid": "4caf2ddc-f67c-4696-8934-6d9d675de4a7",
+        "index": 4,
+        "isZeroPoint": false,
+        "startIndex": 217,
+        "text": "يوسف بن عبد الهادي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 51,
+        "guid": "67ea1c51-871f-4493-8b9e-2f0133780e4d",
+        "index": 3,
+        "isZeroPoint": false,
+        "startIndex": 31,
+        "text": "شهاب الدين بن الشريفة",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 210,
+        "guid": "f38fef45-f2b3-4ff3-95d6-7ebffd71a4b3",
+        "index": 4,
+        "isZeroPoint": false,
+        "startIndex": 192,
+        "text": "حسين بن علي بن مفرج",
+        "type": "person"
+      }
+    ],
+    "text": "قرأت من أوله إلى هنا على الشيخ شهاب الدين بن الشريفة بإجازته من المشايخ الثلاثة وصح ذلك وثبت في ثلث مجالس آخرها يوم الثلاثاء حادي عشر شهر الله المحرم سنة سبعين وثمان ماية وسمع هذا الجزء الشيخ حسين بن علي بن مفرج وكتب يوسف بن عبد الهادي"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "عبد الله بن أحمد بن قدامه المقدسي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/261321728"
+        ],
+        "work_title": [
+          "كتاب التوابين"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1384"
+        ],
+        "folio_number": [
+          "4r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f9.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f9.item.r=%22Arabe%201384%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 163,
+        "guid": "0f7eaa67-fa80-47ef-8898-70b33fa77d8f",
+        "index": 6,
+        "isZeroPoint": false,
+        "startIndex": 137,
+        "text": "أبو محمد عبد الله ابن المحب",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "writer",
+            "reader"
+          ]
+        },
+        "endIndex": 292,
+        "guid": "17aac7f8-672a-4c61-bfea-9c9163b2cfca",
+        "index": 7,
+        "isZeroPoint": false,
+        "startIndex": 268,
+        "text": "يوسف بن حسن بن عبد الهادي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 89,
+        "guid": "2c46b664-960e-4016-84db-48aa8b1d9891",
+        "index": 4,
+        "isZeroPoint": false,
+        "startIndex": 79,
+        "text": "ابن البالسي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 51,
+        "guid": "41ce83ec-159c-4232-b45d-b144752f78b1",
+        "index": 2,
+        "isZeroPoint": false,
+        "startIndex": 31,
+        "text": "شهاب الدين بن الشريفة",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "9"
+          ],
+          "month": [
+            "1"
+          ],
+          "weekday": [
+            "Yawm al-ahad"
+          ],
+          "year": [
+            "870"
+          ]
+        },
+        "endIndex": 261,
+        "guid": "50a5b9c9-30f8-44dc-8b31-5c16743f53bf",
+        "index": 6,
+        "isZeroPoint": false,
+        "startIndex": 220,
+        "text": "يوم الأحد تاسع المحرم سنة سبعين وثمان ماية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 134,
+        "guid": "6c1a23be-38a1-41ab-8a7b-f0109c44882a",
+        "index": 9,
+        "isZeroPoint": false,
+        "startIndex": 130,
+        "text": "المزي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 116,
+        "guid": "ad1ebaa0-0959-43c2-abc0-6a7e53a28e08",
+        "index": 5,
+        "isZeroPoint": false,
+        "startIndex": 104,
+        "text": "أحمد المرداوي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 190,
+        "guid": "bb90bf2e-1154-41a3-89fd-2ce05a4dfc59",
+        "index": 7,
+        "isZeroPoint": false,
+        "startIndex": 180,
+        "text": "ابن أبي عمر",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 210,
+        "guid": "e7cf6359-20be-4ee8-b6e2-ce81d9ca0145",
+        "index": 8,
+        "isZeroPoint": false,
+        "startIndex": 201,
+        "text": "موفق الدين",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 76,
+        "guid": "f217b5b9-2e6f-4b77-9102-02bacb68ed87",
+        "index": 3,
+        "isZeroPoint": false,
+        "startIndex": 64,
+        "text": "ابن الحرستاني",
+        "type": "person"
+      }
+    ],
+    "text": "قرأت من أوله إلى هنا على الشيخ شهاب الدين بن الشريفة بإجازته من ابن الحرستاني وابن البالسي وعلى [الشيخ] أحمد المرداوي بإجازتهم من المزي وأبو محمد عبد الله ابن المحب عن شيخ الإسلام ابن أبي عمر عن الشيخ موفق الدين وصح ذلك يوم الأحد تاسع المحرم سنة سبعين وثمان ماية وكتب يوسف بن حسن بن عبد الهادي"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "عبد الله بن أحمد بن قدامه المقدسي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/261321728"
+        ],
+        "work_title": [
+          "كتاب التوابين"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1384"
+        ],
+        "folio_number": [
+          "65r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f69.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f69.item.r=%22Arabe%201384%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 182,
+        "guid": "1c871820-9c6f-4774-acd9-9971aa5c85ec",
+        "index": 9,
+        "isZeroPoint": false,
+        "startIndex": 155,
+        "text": "حسين بن علي بن مفرج المرداوي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 51,
+        "guid": "5ba59ebe-dca1-45f1-b253-a0d8434ee106",
+        "index": 3,
+        "isZeroPoint": false,
+        "startIndex": 31,
+        "text": "شهاب الدين بن الشريفة",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "13"
+          ],
+          "month": [
+            "1"
+          ],
+          "weekday": [
+            "Yawm al-khamis"
+          ],
+          "year": [
+            "870"
+          ]
+        },
+        "endIndex": 134,
+        "guid": "b691beb9-5233-4a02-8f9e-e8e1c0705dff",
+        "index": 8,
+        "isZeroPoint": false,
+        "startIndex": 79,
+        "text": "يوم الخميس ثالث عشر شهر الله المحرم سنة سبعين وثمان ماية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "role": [
+            "writer",
+            "reader"
+          ]
+        },
+        "endIndex": 213,
+        "guid": "dbb1b275-95e1-406f-bda8-8d041e0b0fab",
+        "index": 10,
+        "isZeroPoint": false,
+        "startIndex": 189,
+        "text": "يوسف بن حسن بن عبد الهادي",
+        "type": "person"
+      }
+    ],
+    "text": "قرأت من أوله إلى هنا على الشيخ شهاب الدين بن الشريفة وذلك في أربعة مجالس آخرها يوم الخميس ثالث عشر شهر الله المحرم سنة سبعين وثمان ماية وسمع المجلس الأخير حسين بن علي بن مفرج المرداوي وكتب يوسف بن حسن بن عبد الهادي"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "عبد الله بن أحمد بن قدامه المقدسي"
+        ],
+        "author_viaf": [
+          "http://viaf.org/viaf/261321728"
+        ],
+        "work_title": [
+          "كتاب التوابين"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1384"
+        ],
+        "folio_number": [
+          "83v"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f88.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000791q/f88.item.r=%22Arabe%201384%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 228,
+        "guid": "25e2dd4d-0a79-4354-9858-21a96868483d",
+        "index": 5,
+        "isZeroPoint": false,
+        "startIndex": 197,
+        "text": "زين الدين عمر بن محمد بن الشرابي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "15"
+          ],
+          "month": [
+            "1"
+          ],
+          "weekday": [
+            "Yawm al-ahad"
+          ],
+          "year": [
+            "870"
+          ]
+        },
+        "endIndex": 95,
+        "guid": "390c0324-c281-41cc-9c8c-6566ea4a00a8",
+        "index": 4,
+        "isZeroPoint": false,
+        "startIndex": 41,
+        "text": "يوم الأحد خامس عشر شهر الله المحرم سنة سبعين وثمان ماية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 188,
+        "guid": "63c024ba-0ffc-4223-98aa-89bf55f9433c",
+        "index": 11,
+        "isZeroPoint": false,
+        "startIndex": 161,
+        "text": "حسين بن علي بن مفرج المرداوي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 132,
+        "guid": "e98053d2-8891-4c1b-8aa8-c2333e961bab",
+        "index": 4,
+        "isZeroPoint": false,
+        "startIndex": 112,
+        "text": "شهاب الدين بن الشريفة",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "writer",
+            "reader"
+          ]
+        },
+        "endIndex": 265,
+        "guid": "e988fa23-dd3e-49a2-b94a-9defeee62eea",
+        "index": 3,
+        "isZeroPoint": false,
+        "startIndex": 241,
+        "text": "يوسف بن حسن بن عبد الهادي",
+        "type": "person"
+      }
+    ],
+    "text": "قرأت من أوله إلى هنا في خمسة مجالس آخرها يوم الأحد خامس عشر شهر الله المحرم سنة سبعين وثمان ماية وذلك على الشيخ شهاب الدين بن الشريفة فسمع أكثر هذا المجلس الشيخ حسين بن علي بن مفرج المرداوي والشيخ زين الدين عمر بن محمد بن الشرابي وأجاز وكتب يوسف بن حسن بن عبد الهادي"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          true
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "محمد بن عبد الله الأزدي البصري"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "مختصر فتوح الشام"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          "N. 1"
+        ],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1664"
+        ],
+        "folio_number": [
+          "1r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000905j/f5.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000905j/f5.image.r=%22Arabe%201664%22"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "day": [
+            "26"
+          ],
+          "month": [
+            "8"
+          ],
+          "weekday": [
+            "Yawm al-thalatha"
+          ],
+          "year": [
+            "635"
+          ]
+        },
+        "endIndex": 494,
+        "guid": "061eb6c9-e2bd-4b60-975d-7f1226a9481d",
+        "index": 4,
+        "isZeroPoint": false,
+        "startIndex": 420,
+        "text": "يوم الاثنين ويوم الثلاثاء خامس وسادس وعشري شعبان سنة خمس وثلاثين وسـ[ـتمية]",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 110,
+        "guid": "278d151b-af78-479d-9a04-cf853d4ed20b",
+        "index": 9,
+        "isZeroPoint": false,
+        "startIndex": 69,
+        "text": "أبي الفضل جعفر بن علي بن هبة الله الهمداني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 356,
+        "guid": "2f63c830-283d-4503-9217-e91665bd08db",
+        "index": 6,
+        "isZeroPoint": false,
+        "startIndex": 353,
+        "text": "حسين",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "writer",
+            "reader"
+          ]
+        },
+        "endIndex": 526,
+        "guid": "353a4c35-7430-4b80-acef-15daa17acdff",
+        "index": 5,
+        "isZeroPoint": false,
+        "startIndex": 501,
+        "text": "علي بن محمد بن علي البالسي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 403,
+        "guid": "672c0704-e1b2-486d-ae80-f210a0136c10",
+        "index": 7,
+        "isZeroPoint": false,
+        "startIndex": 370,
+        "text": "محمد بن عثمان [بن أسعد] ابن المنجا",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "copyist"
+          ]
+        },
+        "endIndex": 575,
+        "guid": "72532be8-5951-40a4-bb1d-ca780a43226a",
+        "index": 8,
+        "isZeroPoint": false,
+        "startIndex": 556,
+        "text": "محمد بن أحمد الشافعي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 201,
+        "guid": "7834b030-0078-4d3e-a8f0-7f4d05b345a1",
+        "index": 11,
+        "isZeroPoint": false,
+        "startIndex": 152,
+        "text": "نجيب الدين أبو الفتح نصر الله بن أبي العز الشيباني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 128,
+        "guid": "9b4e88fd-19b7-4073-8440-612d1d2166a6",
+        "index": 10,
+        "isZeroPoint": false,
+        "startIndex": 122,
+        "text": "السّلفي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 302,
+        "guid": "c3337c68-d870-4ed8-824b-e593b9c82778",
+        "index": 4,
+        "isZeroPoint": false,
+        "startIndex": 256,
+        "text": "شرف الدين [أبو العباس] أحمد بن محمود بن الجوهري",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 345,
+        "guid": "f9b8b3c6-f762-4dc8-8d79-a02b6406511d",
+        "index": 5,
+        "isZeroPoint": false,
+        "startIndex": 305,
+        "text": "أبو علي الحسن بن علي بن أبي بكر بن الخلال",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 253,
+        "guid": "feb31209-1e18-4b26-8e60-9b11feaa5c6b",
+        "index": 3,
+        "isZeroPoint": false,
+        "startIndex": 204,
+        "text": "شرف الدين أبو المظفر يوسف بن الحسن بن بدر النابلسي",
+        "type": "person"
+      }
+    ],
+    "text": "شاهدت ما مثاله على الاختصار على كتاب فتوح الشام\nبلغت سماعا علي الشيخ أبي الفضل جعفر بن علي بن هبة الله الهمداني بسماعه من السّلفي وسمعه بقراءتي الجماعة نجيب الدين أبو الفتح نصر الله بن أبي العز الشيباني وشرف الدين أبو المظفر يوسف بن الحسن بن بدر النابلسي وشرف الدين [أبو العباس] أحمد بن محمود بن الجوهري وأبو علي الحسن بن علي بن أبي بكر بن الخلال وأخوه حسين في الرابعة ومحمد بن عثمان [بن أسعد] ابن المنجا وآخرون وذلك في يوم الاثنين ويوم الثلاثاء خامس وسادس وعشري شعبان سنة خمس وثلاثين وسـ[ـتمية]\nکتبه علي بن محمد بن علي البالسي عفا الله عنه.  کتبه كما ذكر محمد بن أحمد الشافعي"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "محمد بن عبد الله الأزدي البصري"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "مختصر فتوح الشام"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          "حسام كمال توفيق"
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "wip"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [
+          "N. 2"
+        ],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1664"
+        ],
+        "folio_number": [
+          "1r"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000905j/f5.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "link_to_manuscript": [
+          null
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000905j/f5.image.r=%22Arabe%201664%22"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "reader",
+            "owner"
+          ]
+        },
+        "endIndex": 249,
+        "guid": "0a83223e-826c-418a-abac-801d724197d2",
+        "startIndex": 199,
+        "text": "نور الدين أبي [الحسن علي] ابن مسعود بن نفيس الموصلي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 286,
+        "guid": "15ca7546-fcbd-40ce-b6a1-f011081dee31",
+        "startIndex": 257,
+        "text": "سلامة بن سالم بن سلامة الجعبري",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 670,
+        "guid": "37a780a1-f049-4871-943c-eadf51f30eba",
+        "startIndex": 641,
+        "text": "محمد بن شرف الدين يعقوب الحلبي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "writer",
+            "sami"
+          ]
+        },
+        "endIndex": 362,
+        "guid": "69ed4dda-7880-44b7-8705-0d2cc47411a4",
+        "startIndex": 328,
+        "text": "محمد بن أحمد بن محمد النجيب الشافعي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 325,
+        "guid": "744f6a7a-971c-452c-a7ad-a4ffe968c242",
+        "startIndex": 289,
+        "text": "أحمد بن شرف الدين يعقوب بن أحمد [...]",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 519,
+        "guid": "9cdedfa5-bfbd-429a-827c-860c3aa726b1",
+        "startIndex": 477,
+        "text": "شمس الدين محمد بن عبد الرحمن بن سامة الشامي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "2"
+          ],
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "month": [
+            "4"
+          ],
+          "weekday": [
+            "Yawm al-thalatha"
+          ],
+          "year": [
+            "682"
+          ]
+        },
+        "endIndex": 980,
+        "guid": "ae6df6e4-6660-44b2-8d76-37efe94f332d",
+        "startIndex": 920,
+        "text": "يوم الثلاثاء ثاني شهر ربيع الآخر من سنة اثنتين وثمانين وستمية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 474,
+        "guid": "b3abc5e2-1579-4951-bac4-57b7b476eef3",
+        "startIndex": 412,
+        "text": "تقي الدين [أحمد] ابن عبد الحليم بن عبد السلام ابن تيمية الحراني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 141,
+        "guid": "bb4e4fae-d047-48e6-ad72-005172ea8638",
+        "startIndex": 77,
+        "text": "بدر الدين أبي علي الحـ[ـسن] ابن علي بن أبي بكر بن الخلال القلانسي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "editor": [
+            "Said Aljoumani"
+          ],
+          "link_to_person": [
+            null
+          ],
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 807,
+        "guid": "c5255bf4-a1ba-4a87-85ab-983257a0adb2",
+        "startIndex": 776,
+        "text": "محمد بن محمد بن المفضل بن الوزان",
+        "type": "person"
+      }
+    ],
+    "text": "سمع جميع كتاب فتوح الشام من أوله إلى آخره هذا على الشيخ الجليل المسند المكثر بدر الدين أبي علي الحـ[ـسن] ابن علي بن أبي بكر بن الخلال القلانسي أثابه الله بسماعه تراه بقراءة مالكه الشيخ الإمام العالم نور الدين أبي [الحسن علي] ابن مسعود بن نفيس الموصلي الشيخ سلامة بن سالم بن سلامة الجعبري وأحمد بن شرف الدين يعقوب بن أحمد [...] ومحمد بن أحمد بن محمد النجيب الشافعي عفا الله عنه وهذا خطه وآخرون بفوات وهم الإمامان تقي الدين [أحمد] ابن عبد الحليم بن عبد السلام ابن تيمية الحراني وشمس الدين محمد بن عبد الرحمن بن سامة الشامي فاتهما من قوله وفاة أبي [بكر رضي الله] عنه واستخلافه عمر بن الخطاب رضي الله عنهما إلى قوله كتاب من عمرو بن العاص إليهم ومحمد بن شرف الدين يعقوب الحلبي فاته من قوله وفاة أبي بكر رضي الله عنه إلى قوله رجوع عمر بن الخطاب رضي الله عنه ورحمه إلى المدينة [...] محمد بن محمد بن المفضل بن الوزان فاته من قوله وفاة أبي بكر رضي الله عنه واستخلافه عمر بن الخطاب رضي الله عنه [صح] ذلك وثبت في أربعة مجالس آخرها يوم الثلاثاء ثاني شهر ربيع الآخر من سنة اثنتين وثمانين وستمية حامدا ومسـ[ـتغفرا]"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "محمد بن عبد الله الأزدي البصري"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "مختصر فتوح الشام"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1664"
+        ],
+        "folio_number": [
+          "82v"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000905j/f88.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000905j/f88.image.r=%22Arabe%201664%22"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 420,
+        "guid": "10ec6483-2abf-4dda-9251-89fda172fd05",
+        "index": 7,
+        "isZeroPoint": false,
+        "startIndex": 372,
+        "text": "أبي الحسن علي بن أحمد بن إسحق بن إبراهيم البغدادي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 481,
+        "guid": "6d80303a-1b45-4054-8026-5ac6001cac03",
+        "index": 9,
+        "isZeroPoint": false,
+        "startIndex": 461,
+        "text": "الحسين بن زياد الرملي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "day": [
+            "24"
+          ],
+          "month": [
+            "2"
+          ],
+          "year": [
+            "812"
+          ]
+        },
+        "endIndex": 683,
+        "guid": "6f899d85-4d22-4941-b27a-154b76806873",
+        "index": 8,
+        "isZeroPoint": false,
+        "startIndex": 634,
+        "text": "الرابع والعشرين من صفر من سنة اثنتي عشر وثمان ماية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "location": [
+            [
+              "bilad-al-sham",
+              "jerusalem",
+              "al-aqsa_mosque"
+            ]
+          ]
+        },
+        "endIndex": 629,
+        "guid": "a57e0dbc-7a21-4eb4-932e-4f0ff2cca90e",
+        "index": 9,
+        "isZeroPoint": false,
+        "startIndex": 603,
+        "text": "المسجد الأقصى بالقدس الشريف",
+        "type": "place"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 256,
+        "guid": "a5c7d36c-13fa-44a2-8a36-c1082305f99b",
+        "index": 5,
+        "isZeroPoint": false,
+        "startIndex": 205,
+        "text": "أبي إسحق إبراهيم بن سعيد ابن عبد الله التجيبي الحبال",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 456,
+        "guid": "bf9d8dd4-3199-4ec5-9fd7-def9d29f6c14",
+        "index": 8,
+        "isZeroPoint": false,
+        "startIndex": 425,
+        "text": "أبي العباس الوليد بن حماد الرملي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 158,
+        "guid": "c12755d1-9d17-4c97-9f9f-6b35449fb62a",
+        "index": 3,
+        "isZeroPoint": false,
+        "startIndex": 143,
+        "text": "السلفي الأصبهاني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 200,
+        "guid": "d24f4662-b22f-437c-9e69-c53168a5bf52",
+        "index": 4,
+        "isZeroPoint": false,
+        "startIndex": 163,
+        "text": "أبي الحسين أحمد بن محمد بن مسيح المقري",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 565,
+        "guid": "e00e9ea9-eb04-4449-a343-13393cb2271a",
+        "index": 10,
+        "isZeroPoint": false,
+        "startIndex": 499,
+        "text": "محمد بن عبد الجليل بن عبد الكريم بن عثمان المقدسي المعروف بالموقاني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 128,
+        "guid": "f643cc10-55b7-4d24-a59f-d0c0f9a2adf7",
+        "index": 2,
+        "isZeroPoint": false,
+        "startIndex": 93,
+        "text": "أبي علي الحسن بن أحمد بن يوسف الأوقي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sanad_al_musmi"
+          ]
+        },
+        "endIndex": 367,
+        "guid": "f7662f7a-3ecc-4bcf-8840-f328fd9c0b67",
+        "index": 6,
+        "isZeroPoint": false,
+        "startIndex": 314,
+        "text": "أبي العباس منير بن أحمد بن الحسن بن علي بن منير الخشاب",
+        "type": "person"
+      }
+    ],
+    "text": "قرأت جميع هذا الكتاب وهو فتوح الشام تصنيف أبي إسماعيل الأزدي البُصري على الشيخ الإمام الزاهد أبي علي الحسن بن أحمد بن يوسف الأوقي بحق سماعه من السلفي الأصبهاني عن أبي الحسين أحمد بن محمد بن مسيح المقري عن أبي إسحق إبراهيم بن سعيد ابن عبد الله التجيبي الحبال (في الأصل الىىحيني؟ والتصحيح من تذكرة الحفاظ للذهبي) عن أبي العباس منير بن أحمد بن الحسن بن علي بن منير الخشاب عن أبي الحسن علي بن أحمد بن إسحق بن إبراهيم البغدادي عن أبي العباس الوليد بن حماد الرملي عن الحسين بن زياد الرملي عن المصنف الشيخ محمد بن عبد الجليل بن عبد الكريم بن عثمان المقدسي المعروف بالموقاني وجماعة أثبتت أسماءهم في الأصل وذلك بالمسجد الأقصى بالقدس الشريف في الرابع والعشرين من صفر من سنة اثنتي عشر وثمان ماية والحمد لله وحده"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          true
+        ],
+        "type": [
+          "qira"
+        ]
+      },
+      "context": {
+        "author_name": [
+          "عبد الرحمن بن عبد الله بن عبد الحكم بن أعين القرشي"
+        ],
+        "author_viaf": [
+          null
+        ],
+        "work_title": [
+          "فتوح مصر وأخبارها"
+        ]
+      },
+      "edit": {
+        "amended_by": [
+          null
+        ],
+        "date_status": [
+          "finished"
+        ],
+        "editor": [
+          "Said Aljoumani"
+        ],
+        "person_status": [
+          "wip"
+        ],
+        "place_status": [
+          "finished"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "object": {
+        "audition_certificate_number": [],
+        "catalog": [
+          null
+        ],
+        "classmark": [
+          "Arabe 1686"
+        ],
+        "folio_number": [
+          "194v"
+        ],
+        "image_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000917v/f208.highres"
+        ],
+        "library": [
+          "BNF"
+        ],
+        "manuscript_link": [
+          "https://gallica.bnf.fr/ark:/12148/btv1b11000917v/f208.item.r=%22Arabe%201686%22.zoom"
+        ]
+      }
+    },
+    "properties": [
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 282,
+        "guid": "0bc0c8f6-bd6d-45d5-a28e-ddb09e28c161",
+        "index": 5,
+        "isZeroPoint": false,
+        "startIndex": 251,
+        "text": "أبو الحسن مروان بن علي القيسراني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 557,
+        "guid": "285eb20c-8bde-4938-96aa-b7883743b6bb",
+        "index": 14,
+        "isZeroPoint": false,
+        "startIndex": 536,
+        "text": "صلاح بن ربيعة النابلسي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 314,
+        "guid": "3ffe5c5e-4347-43df-8b33-ca099648b7cf",
+        "index": 6,
+        "isZeroPoint": false,
+        "startIndex": 285,
+        "text": "إبراهيم بن عيسى الموصلي الضرير",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 392,
+        "guid": "40fff480-0d09-44b1-a840-66a38f6a21d3",
+        "index": 9,
+        "isZeroPoint": false,
+        "startIndex": 365,
+        "text": "ياسين بن عبد العزيز النابلسي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 444,
+        "guid": "45748538-f8ea-4b89-9a5f-aebf111e5e49",
+        "index": 11,
+        "isZeroPoint": false,
+        "startIndex": 426,
+        "text": "عبد المنعم بن موهوب",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 533,
+        "guid": "4756c144-840b-411c-b4f6-af22b7153c5b",
+        "index": 13,
+        "isZeroPoint": false,
+        "startIndex": 513,
+        "text": "محمد بن أحمد اليبرودي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 618,
+        "guid": "59cc246d-da4e-42a0-865c-8d2d45bff8b5",
+        "index": 16,
+        "isZeroPoint": false,
+        "startIndex": 596,
+        "text": "علي بن هبة الله الحاملي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 716,
+        "guid": "5f45d5d0-f5e6-4e3a-bf50-d07dbb7db192",
+        "index": 19,
+        "isZeroPoint": false,
+        "startIndex": 695,
+        "text": "إسماعيل بن قاسم الزيات",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "writer"
+          ]
+        },
+        "endIndex": 752,
+        "guid": "62794a82-13d6-4204-bf36-0a2958285c8c",
+        "index": 20,
+        "isZeroPoint": false,
+        "startIndex": 731,
+        "text": "إبراهيم بن حاتم الأسدي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 338,
+        "guid": "7c1bd8dd-f75e-41d4-a7aa-5d3f1fb2c01a",
+        "index": 7,
+        "isZeroPoint": false,
+        "startIndex": 317,
+        "text": "غياث بن [...] الأرتاحي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 199,
+        "guid": "9ef48da4-52a2-4beb-90e6-31a9ecbf27fd",
+        "index": 23,
+        "isZeroPoint": false,
+        "startIndex": 162,
+        "text": "أبي طاهر أحمد بن محمد السلفي الأصبهاني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 423,
+        "guid": "a473f2de-099d-40d5-afa1-c3c196b47d3e",
+        "index": 10,
+        "isZeroPoint": false,
+        "startIndex": 395,
+        "text": "مفرج بن عمر بن عياد القيسراني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 362,
+        "guid": "a57d92b4-7d8b-4b69-a9bc-eb3ca3e86250",
+        "index": 8,
+        "isZeroPoint": false,
+        "startIndex": 341,
+        "text": "منصور بن ماحي الأنصاري",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "location": [
+            [
+              "egypt"
+            ]
+          ]
+        },
+        "endIndex": 789,
+        "guid": "aec1dc1d-75be-4906-9ceb-7338c4b304af",
+        "index": 11,
+        "isZeroPoint": false,
+        "startIndex": 787,
+        "text": "مصر",
+        "type": "place"
+      },
+      {
+        "attributes": {
+          "role": [
+            "musmi"
+          ]
+        },
+        "endIndex": 118,
+        "guid": "bb8f3bc6-b876-40c8-b2d7-01f10967f947",
+        "index": 2,
+        "isZeroPoint": false,
+        "startIndex": 80,
+        "text": "أبي صادق مرشد بن يحيى بن القاسم المديني",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 241,
+        "guid": "dcb72cd9-b94b-4824-a281-91c63c6f5605",
+        "index": 4,
+        "isZeroPoint": false,
+        "startIndex": 208,
+        "text": "أبو الأسوار عمر بن المنخل الدربندي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "copyist"
+          ]
+        },
+        "endIndex": 871,
+        "guid": "dee8a02f-d531-4a78-b2e5-04ed6c43a912",
+        "index": 22,
+        "isZeroPoint": false,
+        "startIndex": 834,
+        "text": "إسماعيل بن عبد الرحمن بن أحمد الأنصاري",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 692,
+        "guid": "e3e7556a-b77a-4697-b9d2-dc974a0aff37",
+        "index": 23,
+        "isZeroPoint": false,
+        "startIndex": 651,
+        "text": "سيد الأهل بن علي بن سعود الأنصاري البوصيري",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "month": [
+            "12"
+          ],
+          "year": [
+            "526"
+          ]
+        },
+        "endIndex": 826,
+        "guid": "ea8ee112-4760-495f-b336-efd71f813f44",
+        "index": 10,
+        "isZeroPoint": false,
+        "startIndex": 794,
+        "text": "ذي الحجة من سنة ست عشرة وخمس ماية",
+        "type": "date"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 593,
+        "guid": "f049bf23-8366-4459-ad12-c4cc935ffa95",
+        "index": 15,
+        "isZeroPoint": false,
+        "startIndex": 560,
+        "text": "الخضر بن علي بن أبي [اليسر] الصوري",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 648,
+        "guid": "f6cb2747-8a63-4e05-b320-aa3ab0272d6f",
+        "index": 17,
+        "isZeroPoint": false,
+        "startIndex": 621,
+        "text": "عبد العزيز بن يوسف الأردبيلي",
+        "type": "person"
+      },
+      {
+        "attributes": {
+          "role": [
+            "sami"
+          ]
+        },
+        "endIndex": 510,
+        "guid": "f88533d0-2a7c-4954-bc5d-e0070cfeaa15",
+        "index": 22,
+        "isZeroPoint": false,
+        "startIndex": 461,
+        "text": "سيد الأهل بن أبي الفضل المصري علي بن معروف الخليلي",
+        "type": "person"
+      }
+    ],
+    "text": "شاهدت طبقة السماع [... ...] فنقلتها [...]\nسمع الكتاب من أوله إلى آخره على الشيخ أبي صادق مرشد بن يحيى بن القاسم المديني وفقه الله تعالى الشيخ الأجل الحافظ المفيد أبي طاهر أحمد بن محمد السلفي الأصبهاني والشيخ أبو الأسوار عمر بن المنخل الدربندي والفقيه أبو الحسن مروان بن علي القيسراني وإبراهيم بن عيسى الموصلي الضرير وغياث بن [...] الأرتاحي ومنصور بن ماحي الأنصاري وياسين بن عبد العزيز النابلسي ومفرج بن عمر بن عياد القيسراني وعبد المنعم بن موهوب القارئ الواعظ وسيد الأهل بن أبي الفضل المصري علي بن معروف الخليلي ومحمد بن أحمد اليبرودي وصلاح بن ربيعة النابلسي والخضر بن علي بن أبي [اليسر] الصوري وعلي بن هبة الله الحاملي وعبد العزيز بن يوسف الأردبيلي وسيد الأهل بن علي بن سعود الأنصاري البوصيري وإسماعيل بن قاسم الزيات وكاتب السماع إبراهيم بن حاتم الأسدي وذلك بحق إجازته عن إبراهيم وكتب بمصر في ذي الحجة من سنة ست عشرة وخمس ماية [...] إسماعيل بن عبد الرحمن بن أحمد الأنصاري الكاتب"
+  },
+  {
+    "metadata": {
+      "characteristics": {
+        "copy": [
+          false
+        ],
+        "type": [
+          "qira"
