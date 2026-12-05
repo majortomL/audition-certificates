@@ -264,3 +264,28 @@ Die Anwendung soll helfen, Muster in den Samāʿ-Bescheinigungen sichtbar zu mac
 - mögliche Forschungsfragen für die weitere Quellenarbeit
 
 Sie ist ein Werkzeug zur Orientierung und Hypothesenbildung, nicht das Ende der Analyse.
+
+## Personen-Normdatei (ACP)
+
+Über **Identity → Authority persons (ACP)** werden Personen nicht mehr über ihren Namens-String, sondern über die Personen-Normdatei des Projekts zusammengeführt ([authorityfiles-v1](https://github.com/arabicmanuscript001-bit/authorityfiles-v1)). Jede Personen-Annotation wird über ihre GUID einer ACP-ID zugeordnet. Gleichlautende Namen verschiedener Personen bleiben so getrennt, und unterschiedliche Schreibweisen derselben Person werden zusammengeführt. Nicht zugeordnete Nennungen werden in diesem Modus ausgeblendet. Wie viele Nennungen zugeordnet sind, zeigt die Kopfzeile.
+
+**Links → Teacher to hearer** verbindet im selben Zertifikat Lehrer (`musmi`) mit Hörern (`sami`, `reader`). Die Detailansicht einer Person listet ihre Lehrer und Hörer auf.
+
+Der Index `resources/authority_persons.json` wird aus einem lokalen Klon der Normdatei erzeugt:
+
+```bash
+git clone https://github.com/arabicmanuscript001-bit/authorityfiles-v1
+python python/build_authority_index.py authorityfiles-v1/persons
+```
+
+## Ansichten auf Basis der Normdatei
+
+Über die Reiter oberhalb der Grafik stehen neben dem Netzwerk weitere Ansichten zur Verfügung. Sie arbeiten immer mit den in der Normdatei identifizierten Personen (unabhängig von **Identity**) und folgen der Suche sowie dem Jahresfilter der Zeitleiste. Ein Klick auf eine Person öffnet ihre Detailansicht; dabei wird **Identity** automatisch auf *Authority persons (ACP)* gestellt.
+
+- **Transmission**: Lehrer → Hörer über die Zeit. Jede Person steht beim Medianjahr der Bescheinigungen, in denen sie lehrt oder hört. Gestrichelte Linien folgen dem annotierten Isnad (`sanad_al_musmi`) in Textreihenfolge; Personen, die nur im Isnad vorkommen, stehen eine Generation (30 Jahre) vor ihrem Nachfolger. Am aussagekräftigsten mit einem ausgewählten Werk. Beim Überfahren einer Person werden ihre Lehrer- und Schülerketten hervorgehoben.
+- **People**: alle identifizierten Personen nach belegtem Zeitraum (Normdatei) und Anzahl der Bescheinigungen, gefärbt nach der häufigsten Rolle.
+- **Teachers × works**: welche Lehrer welche Werke wie oft weitergegeben haben.
+- **Study circles**: Personen, die wiederholt gemeinsam auftreten (Paare und Gruppen, in denen alle Mitglieder mindestens *n*-mal zusammen vorkommen).
+- **Authority coverage**: Anteil identifizierter Nennungen nach Bibliothek, Werk und Zeitraum; häufigste nicht identifizierte Namen (hervorgehoben, wenn dieselbe Namensform anderswo genau einer Person zugeordnet ist); gleiche Namen für verschiedene Personen; Personen mit vielen Namensformen.
+
+In der Detailansicht einer Person zeigt **Career** ihre Rollen pro Jahr. Bei identifizierten Personen ist der belegte Zeitraum der Normdatei hinterlegt, Lebensdaten sind gestrichelt markiert. Bescheinigungen außerhalb dieses Zeitraums oder nach dem Todesjahr werden schwarz umrandet und aufgelistet: Hier lohnt sich eine Prüfung von Zuordnung oder Datierung.

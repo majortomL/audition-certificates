@@ -32,13 +32,20 @@
         <input id="searchInput" type="search" placeholder="Person, place, work, library, text">
       </label>
       <label>
+        <span>Identity</span>
+        <select id="identityModeSelect">
+          <option value="names" selected>Name strings</option>
+          <option value="authority">Authority persons (ACP)</option>
+        </select>
+      </label>
+      <label class="network-only">
         <span>Layout</span>
         <select id="layoutModeSelect">
           <option value="clustered" selected>Clustered ForceAtlas2</option>
           <option value="bipartite">Bipartite places/people</option>
         </select>
       </label>
-      <label>
+      <label class="network-only">
         <span>Nodes</span>
         <select id="nodeTypeSelect">
           <option value="both">People and places</option>
@@ -46,15 +53,16 @@
           <option value="place">Places</option>
         </select>
       </label>
-      <label>
+      <label class="network-only">
         <span>Links</span>
         <select id="linkTypeSelect">
           <option value="mixed">People-place and co-presence</option>
           <option value="person-place">People to places</option>
           <option value="person-person">Person co-presence</option>
+          <option value="teacher-hearer">Teacher to hearer</option>
         </select>
       </label>
-      <label>
+      <label class="network-only">
         <span>Limit</span>
         <select id="nodeLimitSelect">
           <option value="90">90 nodes</option>
@@ -66,7 +74,7 @@
           <option value="0">No limit</option>
         </select>
       </label>
-      <label>
+      <label class="network-only">
         <span>Cluster Density</span>
         <select id="clusterDensitySelect">
           <option value="0.75">Loose</option>
@@ -75,7 +83,7 @@
           <option value="1.75">Very tight</option>
         </select>
       </label>
-      <label>
+      <label class="network-only">
         <span>Community Distance</span>
         <select id="communityDistanceSelect">
           <option value="0.75">Near</option>
@@ -88,7 +96,16 @@
     </section>
 
     <main class="workspace">
-      <section class="graph-pane" aria-label="Network graph">
+      <div class="view-area" id="viewArea">
+        <nav class="view-tabs" id="viewTabs" role="tablist" aria-label="Views">
+          <button type="button" role="tab" data-view="network" class="active" aria-selected="true">Network</button>
+          <button type="button" role="tab" data-view="transmission" aria-selected="false">Transmission</button>
+          <button type="button" role="tab" data-view="people" aria-selected="false">People</button>
+          <button type="button" role="tab" data-view="matrix" aria-selected="false">Teachers &times; works</button>
+          <button type="button" role="tab" data-view="circles" aria-selected="false">Study circles</button>
+          <button type="button" role="tab" data-view="coverage" aria-selected="false">Authority coverage</button>
+        </nav>
+      <section class="graph-pane" id="graphPane" aria-label="Network graph">
         <canvas id="graphCanvas"></canvas>
         <div class="graph-overlay">
           <div class="graph-status">
@@ -98,6 +115,9 @@
           <div id="hoverText"></div>
         </div>
       </section>
+        <section class="view-pane" id="viewPane" aria-label="Authority views" hidden></section>
+        <div id="vizTooltip" class="viz-tooltip" role="tooltip" hidden></div>
+      </div>
 
       <aside class="detail-pane" id="detailPane" aria-label="Detail view">
         <div class="empty-detail">
@@ -113,13 +133,14 @@
           <h2>Timeline</h2>
           <p id="timelineCaption">Certificates grouped by dated annotations.</p>
         </div>
+        <div id="timelineLegend" class="timeline-legend" aria-label="Libraries"></div>
         <button id="clearTimelineButton" type="button">Clear years</button>
       </div>
       <svg id="timelineSvg" role="img" aria-label="Certificate timeline"></svg>
     </section>
   </div>
 
-  <script src="js/app.js?v=bipartite-layout-20260713"></script>
+  <script src="js/app.js?v=authority-views-20261205"></script>
 </body>
 
 </html>
